@@ -1,0 +1,2019 @@
+[
+ {
+  "id": "us-mn-saint-paul",
+  "state": "MN",
+  "name": "Saint Paul",
+  "group": "City",
+  "label": "Police impound lots",
+  "scope": "Police and snow emergency impounds in Saint Paul. Private tows may be missing.",
+  "note": "Check which lot has your car before traveling. The seasonal lot operates October 15 through April 15.",
+  "status": "Public lookup",
+  "url": "https://www.towxchange.net/apps/PublicSearch2/FindVehicle.php?Key=bf7041993d812138e5b4981fe1b44c1b79993052",
+  "agency": "https://www.stpaul.gov/departments/police/administration-office-chief/support-services-administration/police-impound-lot",
+  "contacts": [
+   [
+    "Saint Paul Police Impound Lot",
+    "651-266-5642",
+    "830 Barge Channel Road, Saint Paul, MN 55107"
+   ],
+   [
+    "Saint Paul Snow Emergency Impound Lot",
+    "651-502-7480",
+    "1129 Cathlin Street, Saint Paul, MN 55108"
+   ],
+   [
+    "Police hotline",
+    "651-266-5757",
+    ""
+   ]
+  ],
+  "inputs": "Plate or VIN",
+  "provider": "towXchange",
+  "links": [],
+  "alias": "st paul",
+  "api": null
+ },
+ {
+  "id": "us-oh-union-county",
+  "state": "OH",
+  "name": "Union County",
+  "group": "County",
+  "label": "Sheriff’s towing rotation",
+  "scope": "The county’s approved towing roster is unconfirmed.",
+  "note": "The September 1, 2026 reapproval applied to light, medium and specialty towing. Ask the sheriff for the assigned operator. The email below is for rotation questions.",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.unioncountyohio.gov/towrotationprogram",
+  "contacts": [
+   [
+    "Rotation questions",
+    "UCSOTowRotation@unioncountyohio.gov",
+    ""
+   ]
+  ],
+  "inputs": "Contact the sheriff",
+  "provider": "Union County Sheriff's Office",
+  "links": [],
+  "alias": "marysville",
+  "api": null
+ },
+ {
+  "id": "us-nc-state-highway-patrol",
+  "state": "NC",
+  "name": "North Carolina",
+  "group": "Statewide",
+  "label": "State Highway Patrol",
+  "scope": "Only tows requested by the patrol during the last 60 days.",
+  "note": "Allow up to 24 hours for a record to appear. For city or county police tows, contact the requesting agency. If the main page does not open, try the legacy patrol lookup below.",
+  "status": "Public lookup",
+  "url": "https://vehicle-search.ncshp.gov/towed",
+  "agency": "https://www.ncshp.gov/",
+  "contacts": [],
+  "inputs": "Plate or VIN",
+  "provider": "North Carolina State Highway Patrol",
+  "links": [
+   [
+    "Legacy patrol lookup",
+    "https://vehicle-search.ncshp.org/towed"
+   ]
+  ],
+  "alias": "",
+  "api": null
+ },
+ {
+  "id": "us-ut-statewide-impound-vehicle-service",
+  "state": "UT",
+  "name": "Utah",
+  "group": "Statewide",
+  "label": "Impound Vehicle Service",
+  "scope": "State and private impounds and removals reported to Utah’s system.",
+  "note": "You can also use a state impound form number. A hold can prevent release.",
+  "status": "Public lookup",
+  "url": "https://secure.utah.gov/ivs-client/index.html",
+  "agency": "https://dmv.utah.gov/impounds/retrieving/",
+  "contacts": [
+   [
+    "Impound Vehicle Service",
+    "801-297-7780",
+    ""
+   ]
+  ],
+  "inputs": "Plate and state, VIN or impound form",
+  "provider": "Utah State Tax Commission",
+  "links": [],
+  "alias": "",
+  "api": null
+ },
+ {
+  "id": "us-ok-statewide-law-enforcement-impounds",
+  "state": "OK",
+  "name": "Oklahoma",
+  "group": "Statewide",
+  "label": "DPS stored vehicles",
+  "scope": "Last reported law enforcement impound and storage location.",
+  "note": "Search by VIN. The vehicle may have been released since the report. Confirm possession with the wrecker.",
+  "status": "Public lookup",
+  "url": "https://wa1.dps.state.ok.us/stored_vehicle_finder/",
+  "agency": "https://oklahoma.gov/service/all-pages/impounded-vehicles.html",
+  "contacts": [],
+  "inputs": "VIN only",
+  "provider": "Oklahoma Department of Public Safety",
+  "links": [],
+  "alias": "",
+  "api": null
+ },
+ {
+  "id": "us-il-chicago",
+  "state": "IL",
+  "name": "Chicago",
+  "group": "City",
+  "label": "City tow records",
+  "scope": "City impounds from the last 90 days. Private tows may be missing.",
+  "note": "Check the recorded destination and call the facility. A tow record does not confirm the vehicle is still there.",
+  "status": "Public lookup",
+  "url": "https://data.cityofchicago.org/Transportation/Towed-Vehicles/ygr5-vcbg",
+  "agency": "https://www.chicago.gov/city/en/dataset/relocated_vehicles1.html",
+  "contacts": [
+   [
+    "City of Chicago Tow Facility",
+    "773-265-7605",
+    "701 N. Sacramento, Chicago, IL"
+   ],
+   [
+    "City of Chicago Tow Facility",
+    "773-568-8495",
+    "10300 S. Doty, Chicago, IL"
+   ],
+   [
+    "City of Chicago Tow Facility",
+    "312-744-7550",
+    "400 E. Lower Wacker, Chicago, IL"
+   ]
+  ],
+  "inputs": "License plate",
+  "provider": "City of Chicago Data Portal",
+  "links": [
+   [
+    "Chicago Police search · unverified",
+    "https://publicsearch2.chicagopolice.org/FindMyCar"
+   ]
+  ],
+  "alias": "",
+  "api": "https://data.cityofchicago.org/resource/ygr5-vcbg.json"
+ },
+ {
+  "id": "us-md-baltimore-city",
+  "state": "MD",
+  "name": "Baltimore",
+  "group": "City",
+  "label": "City DOT impounds",
+  "scope": "Baltimore City DOT tows and impounds at city yards.",
+  "note": "Confirm the yard before going. Temporary lots may be used for events. The city’s separate inventory search also accepts a vehicle ID.",
+  "status": "Public lookup",
+  "url": "https://search.autoreturn.com/find-vehicle",
+  "agency": "https://www.baltimorecity.gov/transportation/bcdot-divisions/towing",
+  "contacts": [
+   [
+    "Pulaski Highway Tow Yard",
+    "410-396-9958",
+    "6700 Pulaski Highway, Baltimore, MD 21237"
+   ],
+   [
+    "Fallsway Tow Yard",
+    "410-396-4639",
+    "410 Fallsway, Baltimore, MD 21202"
+   ]
+  ],
+  "inputs": "Plate and state, VIN or tow details",
+  "provider": "Autura / AutoReturn",
+  "links": [
+   [
+    "City inventory search (IVIC)",
+    "https://towing.baltimorecity.gov/Vehicle-Recovery/"
+   ]
+  ],
+  "alias": "",
+  "api": null
+ },
+ {
+  "id": "us-ar-statewide-lost-auto",
+  "state": "AR",
+  "name": "Arkansas",
+  "group": "Statewide",
+  "label": "Lost Auto Arkansas",
+  "scope": "Public sale and notice listings, not a complete list of recent tows.",
+  "note": "The state’s new search address has been difficult to reach. Check the agency notice and call the towing company if known.",
+  "status": "Access limited",
+  "url": "https://awcc.labor.arkansas.gov/lostauto/",
+  "agency": "https://labor.arkansas.gov/news_post/towed-vehicle-search/",
+  "contacts": [],
+  "inputs": "VIN, plate or description",
+  "provider": "Arkansas Towing and Recovery Board",
+  "links": [],
+  "alias": "",
+  "api": null
+ },
+ {
+  "id": "us-tx-harris-county",
+  "state": "TX",
+  "name": "Harris County",
+  "group": "County",
+  "label": "Unincorporated county",
+  "scope": "Reported crash and private tows outside Houston police jurisdiction.",
+  "note": "Released or newly towed vehicles may be missing. Repossessions are reported separately. Have a plate, VIN, or tow location and date ready.",
+  "status": "Public lookup",
+  "url": "https://findmytowedcar.org/harriscountytow",
+  "agency": "https://us12.campaign-archive.com/?id=cc8ed5885c&u=2388251539568ca9658e38730",
+  "contacts": [],
+  "inputs": "Plate, VIN or tow details",
+  "provider": "Find My Towed Car / UR International",
+  "links": [
+   [
+    "Agency selector",
+    "https://findmytowedcar.org/"
+   ]
+  ],
+  "alias": "unincorporated harris",
+  "api": null
+ },
+ {
+  "id": "us-id-statewide-abandoned-vehicle-portal",
+  "state": "ID",
+  "name": "Idaho",
+  "group": "Statewide",
+  "label": "DMV Online notifications",
+  "scope": "Abandoned vehicles and qualifying reported tows, including police requests.",
+  "note": "Enroll in DMV Online and enable electronic notifications. DMV describes processing within 24 business hours, separate from operator reporting. No anonymous search confirmed.",
+  "status": "Sign-in",
+  "url": "https://dmvonline.itd.idaho.gov/",
+  "agency": "https://itd.idaho.gov/news/dude-wheres-my-car-itds-online-portal-has-the-answer/",
+  "contacts": [],
+  "inputs": "DMV account",
+  "provider": "Idaho DMV Online",
+  "links": [
+   [
+    "Notification guide",
+    "https://itd.idaho.gov/news/idahos-abandoned-vehicle-portal-expands-consumer-tools/"
+   ],
+   [
+    "Reporting guidance for operators",
+    "https://itd.idaho.gov/dmv/registrations-plates-titles/abandoned-vehicles/"
+   ],
+   [
+    "Licensed operators only",
+    "https://tow.itd.idaho.gov/"
+   ]
+  ],
+  "alias": "",
+  "api": null
+ },
+ {
+  "id": "us-tx-lubbock",
+  "state": "TX",
+  "name": "Lubbock",
+  "group": "City",
+  "label": "Police tow records",
+  "scope": "Lubbock Police Department tows reported through Find My Towed Car.",
+  "note": "Online searches may fail. Call police non-emergency if the page does not work.",
+  "status": "Access limited",
+  "url": "https://findmytowedcar.org/lubbock",
+  "agency": "https://www.mylubbock.us/613/Reports-Forms",
+  "contacts": [
+   [
+    "Police tow records",
+    "806-775-2865",
+    ""
+   ]
+  ],
+  "inputs": "Plate or VIN",
+  "provider": "Find My Towed Car / UR International",
+  "links": [],
+  "alias": "",
+  "api": null
+ },
+ {
+  "id": "us-ct-statewide-towed-vehicle-portal",
+  "state": "CT",
+  "name": "Connecticut",
+  "group": "Statewide",
+  "label": "State DMV portal",
+  "scope": "Public tow and storage lookup due January 1, 2027.",
+  "note": "The existing dealer inquiry is for authorized businesses. Until the public service is verified, contact the local police or parking authority.",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.cga.ct.gov/2026/act/pa/pdf/2026PA-00024-R00SB-00413-PA.pdf",
+  "contacts": [],
+  "inputs": "Not yet available",
+  "provider": "Connecticut Department of Motor Vehicles",
+  "links": [
+   [
+    "Connecticut DMV",
+    "https://portal.ct.gov/dmv/"
+   ],
+   [
+    "Dealer information only",
+    "https://portal.ct.gov/dmv/commercial-and-industry-services/towing"
+   ]
+  ],
+  "alias": "",
+  "api": null
+ },
+ {
+  "id": "us-tx-el-paso-municipal-vsf",
+  "state": "TX",
+  "name": "El Paso",
+  "group": "City",
+  "label": "Municipal storage facility",
+  "scope": "Vehicles currently at El Paso’s municipal facility only.",
+  "note": "Call for release requirements and a final fee. The online amount is an estimate. Private lots may have separate records.",
+  "status": "Public lookup",
+  "url": "https://www.towxchange.net/apps/PublicSearch2/FindVehicle.php?Key=6b428e79102ffe8659a783c4b73751b2a1a158e1",
+  "agency": "https://eppd.org/public-services/vehicle-towing",
+  "contacts": [
+   [
+    "City of El Paso Municipal Vehicle Storage Facility",
+    "915-212-0205",
+    "11615 Railroad Drive, El Paso, TX 79934"
+   ]
+  ],
+  "inputs": "Plate or VIN",
+  "provider": "towXchange",
+  "links": [
+   [
+    "Facility information",
+    "https://www.vmsolutions.com/el-paso/"
+   ]
+  ],
+  "alias": "vsf",
+  "api": null
+ },
+ {
+  "id": "us-tn-statewide-abandoned-vehicle-portal",
+  "state": "TN",
+  "name": "Tennessee",
+  "group": "Statewide",
+  "label": "Abandoned Vehicle Portal",
+  "scope": "Free owner search announced for January 25, 2027.",
+  "note": "Planned for qualifying abandoned, immobile, police-requested and garagekeeper cases. Release fees may be incomplete. Operator registration is separate.",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.tn.gov/revenue/title-and-registration/online-services.html",
+  "contacts": [],
+  "inputs": "Not yet available",
+  "provider": "Tennessee Department of Revenue",
+  "links": [
+   [
+    "Owner guidance",
+    "https://www.tn.gov/revenue/title-and-registration/online-services/abandoned-vehicle-portal/vehicle-owners.html"
+   ],
+   [
+    "Portal information",
+    "https://www.tn.gov/revenue/title-and-registration/online-services/abandoned-vehicle-portal.html"
+   ],
+   [
+    "Operator guidance",
+    "https://www.tn.gov/revenue/title-and-registration/online-services/abandoned-vehicle-portal/towing-companies--law-enforcement---authorized-users.html"
+   ],
+   [
+    "Authorized operators only",
+    "https://abandonedvehicles.revenue.tn.gov/"
+   ]
+  ],
+  "alias": "tennessee revenue",
+  "api": null
+ },
+ {
+  "id": "us-ny-rochester-rpd-impound",
+  "state": "NY",
+  "name": "Rochester",
+  "group": "City",
+  "label": "Police auto impound",
+  "scope": "RPD impounds from city streets and public-access areas.",
+  "note": "Private-property tows are not reported. Some crash vehicles go elsewhere. Call 311 or the second number below for those vehicles. Follow the city app’s VIN instructions.",
+  "status": "Public lookup",
+  "url": "https://maps.cityofrochester.gov/portal/apps/experiencebuilder/experience?id=11413ffdf35a4cc18b9b1e7f052acecf",
+  "agency": "https://www.cityofrochester.gov/departments/rochester-police-department/rpd-auto-impound",
+  "contacts": [
+   [
+    "RPD Auto Impound",
+    "585-428-6717",
+    "330 Colfax Street, Rochester, NY 14606"
+   ],
+   [
+    "Vehicles towed elsewhere",
+    "585-428-5990",
+    ""
+   ]
+  ],
+  "inputs": "Plate or VIN • follow city instructions",
+  "provider": "City of Rochester / ArcGIS",
+  "links": [
+   [
+    "City data service · technical details",
+    "https://maps.cityofrochester.gov/server/rest/services/Impound_Lot/ImpoundLotInfoV2/FeatureServer/0"
+   ]
+  ],
+  "alias": "",
+  "api": null
+ },
+ {
+  "id": "us-va-norfolk-city-impound",
+  "state": "VA",
+  "name": "Norfolk",
+  "group": "City",
+  "label": "City impound records",
+  "scope": "Current and historical city records, updated daily. Investigative holds excluded.",
+  "note": "Check release status. The storage lot is different from the pickup address. Fees are final only at release.",
+  "status": "Public lookup",
+  "url": "https://data.norfolk.gov/Government/Towing/4dwc-v3t8",
+  "agency": "https://data.norfolk.gov/Government/Towing/4dwc-v3t8",
+  "contacts": [],
+  "inputs": "Plate or VIN",
+  "provider": "City of Norfolk / Socrata",
+  "links": [
+   [
+    "Dataset documentation",
+    "https://data.norfolk.gov/api/views/4dwc-v3t8.json"
+   ]
+  ],
+  "alias": "",
+  "api": "https://data.norfolk.gov/resource/4dwc-v3t8.json"
+ },
+ {
+  "id": "us-ny-buffalo-parking-enforcement",
+  "state": "NY",
+  "name": "Buffalo",
+  "group": "City",
+  "label": "Parking Enforcement",
+  "scope": "Street and city-property tows. Private-property tows excluded.",
+  "note": "A short relocation may move the vehicle up to 500 feet. The separate historical log cannot confirm current custody.",
+  "status": "Public lookup",
+  "url": "https://search.autoreturn.com/find-vehicle",
+  "agency": "https://www.buffalony.gov/1249/Has-My-Car-Been-Towed",
+  "contacts": [
+   [
+    "Parking Enforcement",
+    "716-851-5182",
+    ""
+   ],
+   [
+    "Buffalo Impound",
+    "716-851-5369",
+    "166 Dart Street, Buffalo, NY"
+   ]
+  ],
+  "inputs": "Plate and state, VIN or tow details",
+  "provider": "Autura / AutoReturn",
+  "links": [
+   [
+    "Historical dataset documentation",
+    "https://data.buffalony.gov/api/views/5c88-nfii.json"
+   ],
+   [
+    "Historical log only",
+    "https://data.buffalony.gov/Transportation/Tows/5c88-nfii"
+   ]
+  ],
+  "alias": "",
+  "api": null
+ },
+ {
+  "id": "us-nd-highway-patrol-owner-sought-impounds",
+  "state": "ND",
+  "name": "North Dakota",
+  "group": "Statewide",
+  "label": "Highway Patrol notices",
+  "scope": "Only published impounds where the patrol is seeking an owner.",
+  "note": "Search by plate. The impound location is where the vehicle was taken, not necessarily the lot. Call the listed company to confirm storage.",
+  "status": "Notices",
+  "url": "https://www.statepatrol.nd.gov/ndhp-vehicle-impound-report",
+  "agency": "https://www.statepatrol.nd.gov/",
+  "contacts": [
+   [
+    "Highway Patrol notices",
+    "701-328-2447",
+    ""
+   ],
+   [
+    "Patrol operations",
+    "844-474-6347",
+    ""
+   ],
+   [
+    "Patrol email",
+    "HPOperations@nd.gov",
+    ""
+   ]
+  ],
+  "inputs": "License plate",
+  "provider": "North Dakota State Highway Patrol",
+  "links": [],
+  "alias": "",
+  "api": null
+ },
+ {
+  "id": "us-va-arlington-county-reported-tows",
+  "state": "VA",
+  "name": "Arlington County",
+  "group": "County",
+  "label": "County tow reports",
+  "scope": "Reported tows, including private-property cases in Arlington County.",
+  "note": "The county describes real-time updates, but a report may be missing. A repossession is separate from a tow.",
+  "status": "Public lookup",
+  "url": "https://search.autoreturn.com/find-vehicle",
+  "agency": "https://www.arlingtonva.us/Government/Topics/Towing",
+  "contacts": [
+   [
+    "County tow reports",
+    "703-558-2222",
+    ""
+   ]
+  ],
+  "inputs": "Plate and state, VIN or tow details",
+  "provider": "Autura / AutoReturn",
+  "links": [],
+  "alias": "arlington",
+  "api": null
+ },
+ {
+  "id": "us-tx-round-rock-tow-lookup-pending",
+  "state": "TX",
+  "name": "Round Rock",
+  "group": "City",
+  "label": "Police tow information",
+  "scope": "Local police referral for plate, VIN or location searches.",
+  "note": "The public search has not been confirmed. Call Round Rock Police if it fails. Repossessions are separate.",
+  "status": "Unverified",
+  "url": "https://findmytowedcar.org/",
+  "agency": "https://www.roundrocktexas.gov/city-departments/police/divisions/towing-information/",
+  "contacts": [
+   [
+    "Police tow information",
+    "512-218-5500",
+    ""
+   ]
+  ],
+  "inputs": "Plate or VIN",
+  "provider": "FindMyTowedCar.org",
+  "links": [],
+  "alias": "",
+  "api": null
+ },
+ {
+  "id": "us-ma-cambridge-recent-tow-lookup",
+  "state": "MA",
+  "name": "Cambridge",
+  "group": "City",
+  "label": "Recent tow lookup",
+  "scope": "Recent city reports searchable by plate or make and model.",
+  "note": "Enter at least three plate characters or choose a make and model. For private tows, check signs. Confirm possession and pickup location with the operator.",
+  "status": "Public lookup",
+  "url": "https://www.cambridgema.gov/departments/emergencycommunications/towedvehicles",
+  "agency": "https://www.cambridgema.gov/departments/emergencycommunications/towedvehicles",
+  "contacts": [
+   [
+    "Recent tow lookup",
+    "617-349-3300",
+    ""
+   ],
+   [
+    "B&B Tow",
+    "617-492-5781",
+    "50 Mooney St, Cambridge, MA 02138"
+   ]
+  ],
+  "inputs": "3+ plate characters or make and model",
+  "provider": "City of Cambridge",
+  "links": [],
+  "alias": "",
+  "api": null
+ },
+ {
+  "id": "us-or-portland-police-tows",
+  "state": "OR",
+  "name": "Portland",
+  "group": "City",
+  "label": "Police tow records",
+  "scope": "Reported municipal and police tows, excluding investigative holds.",
+  "note": "If police placed an investigative hold, call Police Auto Records for the investigating unit. Those vehicles do not appear online.",
+  "status": "Public lookup",
+  "url": "https://search.autoreturn.com/find-vehicle",
+  "agency": "https://www.portland.gov/police/divisions/records/towed-vehicles",
+  "contacts": [
+   [
+    "Police tow records",
+    "503-823-0044",
+    ""
+   ]
+  ],
+  "inputs": "Plate and state, VIN or tow details",
+  "provider": "Autura / AutoReturn",
+  "links": [],
+  "alias": "",
+  "api": null
+ },
+ {
+  "id": "us-oh-toledo-police-tows",
+  "state": "OH",
+  "name": "Toledo",
+  "group": "City",
+  "label": "Police impounds",
+  "scope": "Police and municipal impounds reported through Autura.",
+  "note": "Owner-requested private tows may be handled separately. Confirm storage with the listed company.",
+  "status": "Public lookup",
+  "url": "https://search.autoreturn.com/find-vehicle",
+  "agency": "https://toledopolice.com/find-out-about-my-car-or-tow/",
+  "contacts": [
+   [
+    "Police impounds",
+    "419-255-8443",
+    ""
+   ]
+  ],
+  "inputs": "Plate and state, VIN or tow details",
+  "provider": "Autura / AutoReturn",
+  "links": [
+   [
+    "NORIS referral",
+    "https://tpdtowlot.noris.org/"
+   ]
+  ],
+  "alias": "",
+  "api": null
+ },
+ {
+  "id": "us-mo-st-louis-city-tows",
+  "state": "MO",
+  "name": "St. Louis",
+  "group": "City",
+  "label": "City tow program",
+  "scope": "Search by plate, VIN or tow date for city program records.",
+  "note": "Completed does not confirm release. Check the destination, not the pickup address. Fees may increase daily. Private tows and county records may be elsewhere.",
+  "status": "Public lookup",
+  "url": "https://www.stlouis-mo.gov/government/departments/street/towing/lookup/",
+  "agency": "https://www.stlouis-mo.gov/government/departments/street/towing/lookup/",
+  "contacts": [
+   [
+    "City tow program",
+    "314-383-7546",
+    "7410 Hall St, St. Louis, MO 63147"
+   ]
+  ],
+  "inputs": "Plate, VIN or tow date",
+  "provider": "City of St. Louis",
+  "links": [],
+  "alias": "saint louis st louis",
+  "api": null
+ },
+ {
+  "id": "us-va-prince-william-county-reported-private-tows",
+  "state": "VA",
+  "name": "Prince William County",
+  "group": "County",
+  "label": "County private tows",
+  "scope": "Private-property tows reported by participating companies.",
+  "note": "This route does not cover all tows in Manassas or Manassas Park. Check signs and confirm custody with the operator.",
+  "status": "Public lookup",
+  "url": "https://search.autoreturn.com/find-vehicle",
+  "agency": "https://www.pwcva.gov/news/prince-william-county-modernizes-private-towing-process-launch-autura-platform/",
+  "contacts": [
+   [
+    "County private tows",
+    "703-792-6500",
+    ""
+   ]
+  ],
+  "inputs": "Plate and state, VIN or tow details",
+  "provider": "Autura / AutoReturn",
+  "links": [],
+  "alias": "",
+  "api": null
+ },
+ {
+  "id": "us-nc-asheville-police-tows",
+  "state": "NC",
+  "name": "Asheville",
+  "group": "City",
+  "label": "Police-ordered tows",
+  "scope": "Asheville Police orders only. Private parking lots are excluded.",
+  "note": "Check posted signs for private tows. Police permission is needed for holds. AutoReturn also offers phone help.",
+  "status": "Public lookup",
+  "url": "https://search.autoreturn.com/find-vehicle",
+  "agency": "https://www.ashevillenc.gov/service/recover-a-towed-vehicle/",
+  "contacts": [
+   [
+    "Police-ordered tows",
+    "828-252-1110",
+    ""
+   ],
+   [
+    "AutoReturn",
+    "888-217-9731",
+    ""
+   ]
+  ],
+  "inputs": "Plate and state, VIN or tow details",
+  "provider": "Autura / AutoReturn",
+  "links": [],
+  "alias": "",
+  "api": null
+ },
+ {
+  "id": "us-oh-cincinnati-police-impounds",
+  "state": "OH",
+  "name": "Cincinnati",
+  "group": "City",
+  "label": "Police impound unit",
+  "scope": "City and police impounds reported to the partner system.",
+  "note": "Contact the impound unit for tow reason, status and the current fee. Other Hamilton County and private tows may be absent.",
+  "status": "Public lookup",
+  "url": "https://search.autoreturn.com/find-vehicle",
+  "agency": "https://www.cincinnati-oh.gov/police/special-events-permits-regulations-auctions/impound-unit-faq/",
+  "contacts": [
+   [
+    "Police impound unit",
+    "513-352-6370",
+    "3425 Spring Grove Ave, Cincinnati, OH 45225"
+   ]
+  ],
+  "inputs": "Plate and state, VIN or tow details",
+  "provider": "Autura / AutoReturn",
+  "links": [],
+  "alias": "",
+  "api": null
+ },
+ {
+  "id": "us-wa-seattle-police-authorized-impounds",
+  "state": "WA",
+  "name": "Seattle",
+  "group": "City",
+  "label": "Police-authorized impounds",
+  "scope": "Public-street and police-authorized tows handled by Lincoln Towing.",
+  "note": "Check signs for private-property tows. Police must clear investigative holds. Call for the correct lot and final cost.",
+  "status": "Public lookup",
+  "url": "https://www.towxchange.net/apps/PublicSearch2/FindVehicle.php?Key=a0b649e936bf644922aa5fce39a73df435b7b4f5",
+  "agency": "https://www.seattle.gov/your-rights-as-a-customer/find-a-towed-car",
+  "contacts": [
+   [
+    "Police-authorized impounds",
+    "206-364-2000",
+    "12220 Aurora Ave N; 3460 First Ave S; 8425 First Ave S, Seattle, WA"
+   ]
+  ],
+  "inputs": "Plate or VIN",
+  "provider": "Lincoln Towing / towXchange",
+  "links": [
+   [
+    "Lincoln Towing",
+    "https://seattleimpound.com/"
+   ],
+   [
+    "Municipal court guidance",
+    "https://itservicehub.seattle.gov/courts/tickets-and-payments/my-car-got-towed"
+   ]
+  ],
+  "alias": "",
+  "api": null
+ },
+ {
+  "id": "us-ks-wichita-police-impounds-pending",
+  "state": "KS",
+  "name": "Wichita",
+  "group": "City",
+  "label": "Police FindMyCar",
+  "scope": "Unreleased police impounds only. Private tows are excluded.",
+  "note": "Allow two hours for entry. Search may require an image check. If restricted, call WPD Records.",
+  "status": "Access limited",
+  "url": "https://online.wichita.gov/findmycar/",
+  "agency": "https://www.wichita.gov/1611/Laws-Enforcement",
+  "contacts": [
+   [
+    "Police FindMyCar",
+    "316-268-4186",
+    ""
+   ]
+  ],
+  "inputs": "VIN or tag and state",
+  "provider": "Wichita Police Department",
+  "links": [],
+  "alias": "",
+  "api": null
+ },
+ {
+  "id": "us-wi-milwaukee-municipal-tow-lot-pending",
+  "state": "WI",
+  "name": "Milwaukee",
+  "group": "City",
+  "label": "Municipal tow lot",
+  "scope": "Vehicles delivered to the city tow lot.",
+  "note": "Online results are unverified. For a private tow or missing vehicle, call the tow lot.",
+  "status": "Unverified",
+  "url": "https://www.findmytowedcar.org/milwaukee",
+  "agency": "https://city.milwaukee.gov/Parking/ParkingTowLot",
+  "contacts": [
+   [
+    "Municipal tow lot",
+    "414-286-2700",
+    ""
+   ]
+  ],
+  "inputs": "Contact the city",
+  "provider": "FindMyTowedCar",
+  "links": [],
+  "alias": "",
+  "api": null
+ },
+ {
+  "id": "us-ca-fresno-impound-lookup-pending",
+  "state": "CA",
+  "name": "Fresno",
+  "group": "City",
+  "label": "City impound referral",
+  "scope": "Police and parking guidance for vehicles impounded in Fresno.",
+  "note": "The city links to a lookup, but its search is unverified. Contact Fresno Police for assistance.",
+  "status": "Unverified",
+  "url": "https://www.findmytowedcar.org/fresno",
+  "agency": "https://www.fresno.gov/police/frequently-asked-questions/",
+  "contacts": [
+   [
+    "City impound referral",
+    "559-621-7000",
+    ""
+   ]
+  ],
+  "inputs": "Contact the police",
+  "provider": "FindMyTowedCar",
+  "links": [
+   [
+    "City parking guidance",
+    "https://www.fresno.gov/planning/parking/"
+   ]
+  ],
+  "alias": "",
+  "api": null
+ },
+ {
+  "id": "us-ny-new-york-city-centralized-tow-database-pending",
+  "state": "NY",
+  "name": "New York City",
+  "group": "City",
+  "label": "Expanded city database",
+  "scope": "Future public and private tow database, effective November 7, 2027.",
+  "note": "This expansion is not live. Use NYCServ for existing city tows or contact your precinct for a private tow or relocation.",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://legistar.council.nyc.gov/LegislationDetail.aspx?GUID=11246998-67FF-42AC-83FF-B7D1D1AFBCFF&ID=7863053&Options=&Search=",
+  "contacts": [
+   [
+    "Expanded city database",
+    "212-639-9675",
+    ""
+   ]
+  ],
+  "inputs": "Not yet available",
+  "provider": "NYC Department of Finance",
+  "links": [
+   [
+    "Use current NYCServ search",
+    "https://nycserv.nyc.gov/NYCServWeb/PVO_Find_Towed_Vehicle.jsp"
+   ],
+   [
+    "NYC 311",
+    "https://portal.311.nyc.gov/article/?kanumber=KA-02055"
+   ]
+  ],
+  "alias": "nyc brooklyn bronx queens manhattan staten island",
+  "api": null
+ },
+ {
+  "id": "us-ga-sandy-springs-atow-pending",
+  "state": "GA",
+  "name": "Sandy Springs",
+  "group": "City",
+  "label": "A-Tow impounds",
+  "scope": "Sandy Springs vehicles reported to A-Tow. Online access requires verification.",
+  "note": "The linked service showed a login. Contact A-Tow directly. Only police can remove investigative holds.",
+  "status": "Access limited",
+  "url": "https://atowinc.omadi.com/list/views/320",
+  "agency": "https://www.sandyspringsgapolice.gov/vehicle-release/",
+  "contacts": [
+   [
+    "A-Tow impounds",
+    "770-475-1810",
+    "11412 North Fulton Industrial Blvd, Alpharetta, GA 30009"
+   ],
+   [
+    "Police hold clearance",
+    "770-551-6900",
+    ""
+   ]
+  ],
+  "inputs": "Call the provider",
+  "provider": "A-Tow / Omadi",
+  "links": [],
+  "alias": "",
+  "api": null
+ },
+ {
+  "id": "us-al-mobile-police-impound",
+  "state": "AL",
+  "name": "Mobile",
+  "group": "City",
+  "label": "Police impound yard",
+  "scope": "Mobile Police yard records, updated throughout the day.",
+  "note": "The agency says the list reflects impounds received after 8 a.m. Investigative holds require clearance before release. If the search page does not open, use the contact below.",
+  "status": "Public lookup",
+  "url": "https://mobilepd.towbook.net/",
+  "agency": "https://www.mobilepd.org/impound/",
+  "contacts": [
+   [
+    "Police impound yard",
+    "251-208-2585",
+    ""
+   ],
+   [
+    "Impound office",
+    "mpdimpound@cityofmobile.org",
+    ""
+   ]
+  ],
+  "inputs": "Plate or VIN",
+  "provider": "Towbook / City of Mobile Police Department",
+  "links": [
+   [
+    "Police directory",
+    "https://www.mobilepd.org/department-directory/"
+   ]
+  ],
+  "alias": "",
+  "api": null
+ },
+ {
+  "id": "us-la-no-limit-towing-port-allen-pending",
+  "state": "LA",
+  "name": "Port Allen",
+  "group": "Provider",
+  "label": "No Limit Towing",
+  "scope": "Only vehicles reported by this Port Allen operator.",
+  "note": "The company handles private and police impounds. It does not represent every tow in West Baton Rouge Parish. Confirm the lot by phone. If the search page does not open, use the contact below.",
+  "status": "Public lookup",
+  "url": "https://nl20167.towbook.net/",
+  "agency": "https://nolimittowing.net/impounds",
+  "contacts": [
+   [
+    "No Limit Towing",
+    "225-238-1116",
+    "1472 Safe Energy Drive, Port Allen, LA 70767"
+   ],
+   [
+    "Company email",
+    "TowTruck@nolimittowing.net",
+    ""
+   ]
+  ],
+  "inputs": "Plate or VIN",
+  "provider": "No Limit Towing / Towbook",
+  "links": [
+   [
+    "Company search redirect",
+    "https://findmycar.nolimittowing.net/"
+   ]
+  ],
+  "alias": "west baton rouge",
+  "api": null
+ },
+ {
+  "id": "us-in-indianapolis",
+  "state": "IN",
+  "name": "Indianapolis",
+  "group": "City",
+  "label": "City and IMPD impounds",
+  "scope": "City impounds and participating nonconsensual tow reports.",
+  "note": "Repossessions are separate. Do not assume coverage in other Marion County municipalities. Confirm holds and final charges with the facility.",
+  "status": "Public lookup",
+  "url": "https://search.autoreturn.com/find-vehicle",
+  "agency": "https://www.indy.gov/activity/dbns-tow-programs",
+  "contacts": [
+   [
+    "Tegsco facility",
+    "317-308-4479",
+    "325 S Post Road, Indianapolis, IN 46219"
+   ]
+  ],
+  "inputs": "Plate and state, VIN or tow details",
+  "provider": "Autura / AutoReturn",
+  "links": [
+   [
+    "Tegsco storage facility",
+    "https://www.vmsolutions.com/indianapolis/"
+   ]
+  ],
+  "alias": "indy",
+  "api": null
+ },
+ {
+  "id": "us-ms-car-locate-notices",
+  "state": "MS",
+  "name": "Mississippi",
+  "group": "Statewide",
+  "label": "CarLocate notices",
+  "scope": "Qualifying notices from operators using Auto Data Direct.",
+  "note": "This is not a complete or immediate tow list. Review the terms before using the vendor search. No automated access or commercial reuse.",
+  "status": "Notices",
+  "url": "https://carlocate.com/",
+  "agency": "https://www.dor.ms.gov/motor-vehicle/motor-vehicle-titles/abandoned-vehicles",
+  "contacts": [],
+  "inputs": "Plate, VIN or location",
+  "provider": "Auto Data Direct / CarLocate",
+  "links": [
+   [
+    "CarLocate terms",
+    "https://carlocate.com/terms"
+   ]
+  ],
+  "alias": "",
+  "api": null
+ },
+ {
+  "id": "us-ia-des-moines-crow-tow",
+  "state": "IA",
+  "name": "Des Moines",
+  "group": "Provider",
+  "label": "Crow Tow",
+  "scope": "Only vehicles in Crow Tow’s own Des Moines records.",
+  "note": "The company handles private and police impounds. Other operators in Polk County are not covered. Call dispatch to confirm storage. If the search page does not open, use the contact below.",
+  "status": "Public lookup",
+  "url": "https://crowtow9681.towbook.net/",
+  "agency": "https://515crowtow.com/impounded-vehicle-information/",
+  "contacts": [
+   [
+    "Crow Tow",
+    "515-276-9869",
+    ""
+   ]
+  ],
+  "inputs": "Plate or VIN",
+  "provider": "Crow Tow / Towbook",
+  "links": [],
+  "alias": "",
+  "api": null
+ },
+ {
+  "id": "us-nv-sparks-milne",
+  "state": "NV",
+  "name": "Sparks",
+  "group": "Provider",
+  "label": "Milne Towing Services",
+  "scope": "The Sparks provider’s search returned an error during testing.",
+  "note": "Call the company for help. The listed office is not a confirmed pickup address. A search error does not establish that a vehicle is missing.",
+  "status": "Access limited",
+  "url": "https://mts.towbook.net/",
+  "agency": "https://www.milnetowing.com/contact",
+  "contacts": [
+   [
+    "Milne Towing Services",
+    "775-359-0106",
+    "1700 Marietta Way, Sparks, NV 89431"
+   ]
+  ],
+  "inputs": "Plate or VIN",
+  "provider": "Milne / Towbook",
+  "links": [],
+  "alias": "milne",
+  "api": null
+ },
+ {
+  "id": "us-mi-michigan-abandoned",
+  "state": "MI",
+  "name": "Michigan",
+  "group": "Statewide",
+  "label": "Abandoned vehicle search",
+  "scope": "Michigan’s referral for qualifying abandoned vehicles.",
+  "note": "Choose Abandoned Vehicle Search in Online Services. It may not include recent impounds. Search availability is unverified.",
+  "status": "Unverified",
+  "url": "https://dsvsesvc.sos.state.mi.us/TAP/_/",
+  "agency": "https://www.michigan.gov/sos/vehicle/abandoned-vehicles",
+  "contacts": [],
+  "inputs": "Check Online Services for search requirements",
+  "provider": "Michigan Online Services",
+  "links": [],
+  "alias": "",
+  "api": null
+ },
+ {
+  "id": "us-nv-las-vegas-lvmpd",
+  "state": "NV",
+  "name": "Las Vegas",
+  "group": "City",
+  "label": "Metropolitan Police",
+  "scope": "Tows reported within LVMPD jurisdiction only.",
+  "note": "Check lot signs first. North Las Vegas, Henderson and Boulder City use separate agencies. Repossession is different from towing.",
+  "status": "Public lookup",
+  "url": "https://search.autoreturn.com/find-vehicle",
+  "agency": "https://www.lvmpd.com/services/locating-your-towed-or-recovered-stolen-vehicle",
+  "contacts": [
+   [
+    "Metropolitan Police",
+    "702-828-3111",
+    ""
+   ]
+  ],
+  "inputs": "Plate and state, VIN or tow details",
+  "provider": "Autura / AutoReturn",
+  "links": [],
+  "alias": "",
+  "api": null
+ },
+ {
+  "id": "us-pa-philadelphia-ppa",
+  "state": "PA",
+  "name": "Philadelphia",
+  "group": "City",
+  "label": "Parking Authority",
+  "scope": "Philadelphia Parking Authority impounds and recovery assistance.",
+  "note": "Call PPA if the online service fails. For a police relocation, contact the district where you parked. Private lots may use a different tower.",
+  "status": "Unverified",
+  "url": "https://findmytowedcar.org/advancesearch",
+  "agency": "https://philapark.org/tow/",
+  "contacts": [
+   [
+    "Parking Authority",
+    "888-591-3636",
+    ""
+   ]
+  ],
+  "inputs": "Contact the PPA",
+  "provider": "Find My Towed Car",
+  "links": [
+   [
+    "City guidance",
+    "https://www.phila.gov/services/cars-parking-transportation/towing/get-your-car-back-when-it-has-been-towed/"
+   ]
+  ],
+  "alias": "philly ppa",
+  "api": null
+ },
+ {
+  "id": "us-ny-new-york-city-nycserv",
+  "state": "NY",
+  "name": "New York City",
+  "group": "City",
+  "label": "NYCServ city tows",
+  "scope": "NYPD, City Marshal and Sheriff tows across the five boroughs.",
+  "note": "Have your plate number, state and plate type ready. For private tows and relocations contact the local precinct or 311.",
+  "status": "Public lookup",
+  "url": "https://nycserv.nyc.gov/NYCServWeb/PVO_Find_Towed_Vehicle.jsp",
+  "agency": "https://portal.311.nyc.gov/article/?kanumber=KA-02055",
+  "contacts": [
+   [
+    "NYCServ city tows",
+    "212-639-9675",
+    ""
+   ]
+  ],
+  "inputs": "Plate, state and plate type",
+  "provider": "NYCServ",
+  "links": [],
+  "alias": "nyc brooklyn bronx queens manhattan staten island",
+  "api": null
+ },
+ {
+  "name": "Denver",
+  "group": "City",
+  "label": "Tow Tracker",
+  "scope": "Tows to City and County of Denver impound lots.",
+  "note": "Choose Colorado and Denver for a tow details search. For a relocation or a missing result, call the police operator. Private lots may not appear.",
+  "status": "Public lookup",
+  "contacts": [
+   [
+    "Denver Police · press 0",
+    "720-913-2000",
+    ""
+   ],
+   [
+    "Public Nuisance Abatement",
+    "720-913-8044",
+    ""
+   ]
+  ],
+  "inputs": "Plate and state, VIN or tow details",
+  "alias": "",
+  "links": [],
+  "added": "2026-12-14",
+  "id": "us-co-denver",
+  "state": "CO",
+  "agency": "https://www.denvergov.org/Online-Services-Hub/Tow-Tracker",
+  "url": "https://search.autoreturn.com/find-vehicle",
+  "provider": "Autura / AutoReturn",
+  "api": null
+ },
+ {
+  "name": "Minneapolis",
+  "group": "City",
+  "label": "Minneapolis Impound Lot",
+  "scope": "Vehicles at the Minneapolis city impound lot.",
+  "note": "Listed fees are estimates. Payments and additional charges may not yet appear. Review the city’s disclaimer before searching.",
+  "status": "Public lookup",
+  "contacts": [
+   [
+    "Minneapolis Impound Lot",
+    "612-673-5777",
+    "50 Van White Memorial Blvd, Minneapolis, MN 55405"
+   ]
+  ],
+  "inputs": "Plate or VIN",
+  "alias": "mpls",
+  "links": [],
+  "added": "2026-12-14",
+  "id": "us-mn-minneapolis",
+  "state": "MN",
+  "agency": "https://www.minneapolismn.gov/getting-around/parking-driving/impound-lot/vehicle-search/",
+  "url": "https://www.towxchange.net/apps/PublicSearch2/FindVehicle.php?Key=d1b07d3d6e766853c6211231f62208b2e4f8736c",
+  "provider": "towXchange",
+  "api": null
+ },
+ {
+  "name": "Boston",
+  "group": "City",
+  "label": "Boston tow search",
+  "scope": "Boston’s plate search covers the past 15 days.",
+  "note": "Use the plate field on the city page. Call the police tow line for recent tows or if you don’t have your plate number. Call the lot before traveling.",
+  "status": "Public lookup",
+  "contacts": [
+   [
+    "Police tow line",
+    "617-343-4629",
+    ""
+   ],
+   [
+    "Boston Tow Lot",
+    "617-635-3900",
+    ""
+   ]
+  ],
+  "inputs": "License plate",
+  "alias": "",
+  "links": [],
+  "added": "2026-12-14",
+  "id": "us-ma-boston",
+  "state": "MA",
+  "agency": "https://www.boston.gov/departments/transportation/what-you-need-know-about-towing",
+  "url": "https://www.boston.gov/departments/transportation/what-you-need-know-about-towing",
+  "provider": "City of Boston",
+  "api": null
+ },
+ {
+  "name": "Fort Wayne",
+  "group": "City",
+  "label": "Police tow reports",
+  "scope": "Fort Wayne Police referrals to participating tow providers.",
+  "note": "Call the Police Desk if the vehicle is missing from the search. Private tows may not be reported.",
+  "status": "Public lookup",
+  "contacts": [
+   [
+    "Police Desk",
+    "260-427-1222",
+    ""
+   ]
+  ],
+  "inputs": "Plate and state, VIN or tow details",
+  "alias": "ft wayne fwpd",
+  "links": [],
+  "added": "2026-12-14",
+  "id": "us-in-fort-wayne",
+  "state": "IN",
+  "agency": "https://www.cityoffortwayne.in.gov/m/faq",
+  "url": "https://search.autoreturn.com/find-vehicle",
+  "provider": "Autura / AutoReturn",
+  "api": null
+ },
+ {
+  "name": "Austin",
+  "group": "City",
+  "label": "Austin Police wrecker services",
+  "scope": "Reported Austin tows from public roads and participating private lots.",
+  "note": "For a private lot, also call the operator on the posted sign. For public roads, Austin 311 can help with your vehicle details.",
+  "status": "Public lookup",
+  "contacts": [
+   [
+    "AutoReturn",
+    "888-217-9731",
+    ""
+   ],
+   [
+    "Austin 311",
+    "512-974-2000",
+    ""
+   ]
+  ],
+  "inputs": "Plate and state, VIN or tow details",
+  "alias": "",
+  "links": [],
+  "added": "2026-12-14",
+  "id": "us-tx-austin",
+  "state": "TX",
+  "agency": "https://www.austintexas.gov/police/divisions/wrecker-enforcement",
+  "url": "https://search.autoreturn.com/find-vehicle",
+  "provider": "Autura / AutoReturn",
+  "api": null
+ },
+ {
+  "name": "San Diego",
+  "group": "City",
+  "label": "City-authorized tows",
+  "scope": "City of San Diego tows only. Private impounds are separate.",
+  "note": "For an unsuccessful search, call San Diego Police. For a private lot, check the posted towing signs.",
+  "status": "Public lookup",
+  "contacts": [
+   [
+    "AutoReturn",
+    "619-527-4392",
+    ""
+   ],
+   [
+    "Police non-emergency",
+    "619-531-2000",
+    ""
+   ],
+   [
+    "Tow assistance",
+    "service-sd-ca@autoreturn.com",
+    ""
+   ]
+  ],
+  "inputs": "Plate and state, VIN or tow details",
+  "alias": "sdpd",
+  "links": [],
+  "added": "2026-12-14",
+  "id": "us-ca-san-diego",
+  "state": "CA",
+  "agency": "https://www.sandiego.gov/police/services/vehicle-impounds-towing",
+  "url": "https://search.autoreturn.com/find-vehicle",
+  "provider": "Autura / AutoReturn",
+  "api": null
+ },
+ {
+  "name": "Atlanta",
+  "group": "City",
+  "label": "APD Find My Vehicle",
+  "scope": "Atlanta Police impounds reported in the city system.",
+  "note": "Get a release form from APD Property Control before going to the towing company. The release office is separate from the storage lot.",
+  "status": "Public lookup",
+  "contacts": [
+   [
+    "APD Property Control · release office",
+    "404-546-4330",
+    "3493 Donald Lee Hollowell Parkway, Atlanta, GA 30331"
+   ]
+  ],
+  "inputs": "Tag and issuing state or VIN",
+  "alias": "",
+  "links": [],
+  "added": "2026-12-14",
+  "id": "us-ga-atlanta",
+  "state": "GA",
+  "agency": "https://web.atlantaga.gov/impx/",
+  "url": "https://web.atlantaga.gov/impx/",
+  "provider": "Atlanta Police Department",
+  "api": null
+ },
+ {
+  "name": "Chicago",
+  "group": "City",
+  "label": "City vehicle search",
+  "scope": "City relocations and police tows, with a seven-day list.",
+  "note": "A relocation can mean the vehicle was moved to another street. Check the destination before visiting an impound lot. Private tows are excluded.",
+  "status": "Public lookup",
+  "contacts": [
+   [
+    "Streets and Sanitation",
+    "312-744-4444",
+    ""
+   ]
+  ],
+  "inputs": "Plate or VIN",
+  "alias": "relocated relocation",
+  "links": [],
+  "added": "2026-12-14",
+  "id": "us-il-chicago-relocations",
+  "state": "IL",
+  "agency": "https://webapps1.chicago.gov/vehiclesearch/home",
+  "url": "https://webapps1.chicago.gov/vehiclesearch/home",
+  "provider": "City of Chicago",
+  "api": null
+ },
+ {
+  "name": "Fort Worth",
+  "group": "City",
+  "label": "Auto Pound",
+  "scope": "Reported tows through Fort Worth’s city rotation.",
+  "note": "Call customer service if your vehicle is missing from the search. Private tow and repossession reporting is separate.",
+  "status": "Public lookup",
+  "contacts": [
+   [
+    "Auto Pound customer service",
+    "817-349-4022",
+    ""
+   ]
+  ],
+  "inputs": "Plate and state, VIN or tow details",
+  "alias": "ft worth fwpd",
+  "links": [],
+  "added": "2026-12-14",
+  "id": "us-tx-fort-worth",
+  "state": "TX",
+  "agency": "https://police.fortworthtexas.gov/Support-Services/auto-pound",
+  "url": "https://search.autoreturn.com/find-vehicle",
+  "provider": "Autura / AutoReturn",
+  "api": null
+ },
+ {
+  "name": "Houston",
+  "group": "Provider",
+  "label": "MC Towing",
+  "scope": "Private-property tows handled by MC Towing in Houston.",
+  "note": "The company lists a plate or VIN search. Call if you can’t access it. A recent tow may not have been entered yet.",
+  "status": "Access limited",
+  "contacts": [
+   [
+    "MC Towing",
+    "713-222-2277",
+    ""
+   ]
+  ],
+  "inputs": "Plate or VIN per provider",
+  "alias": "",
+  "links": [],
+  "added": "2026-12-14",
+  "id": "us-tx-houston-mc-towing",
+  "state": "TX",
+  "agency": "https://support.propertytow.com/en/support/solutions/articles/48001281189",
+  "url": "https://harriscountytowing15232.towbook.net/",
+  "provider": "MC Towing / Towbook",
+  "api": null
+ },
+ {
+  "name": "Houston",
+  "group": "Provider",
+  "label": "Cody’s Wrecker Service",
+  "scope": "Vehicles handled by Cody’s Wrecker Service in southwest Houston.",
+  "note": "Call the provider with your vehicle details and last parking location. The linked vehicle search may be restricted.",
+  "status": "Access limited",
+  "contacts": [
+   [
+    "Cody’s Wrecker Service",
+    "713-664-7764",
+    ""
+   ]
+  ],
+  "inputs": "Call with vehicle details",
+  "alias": "cody codys wrecker",
+  "links": [],
+  "added": "2026-12-14",
+  "id": "us-tx-houston-codys-wrecker",
+  "state": "TX",
+  "agency": "https://towhtx.com/",
+  "url": "https://713.towbook.net/",
+  "provider": "Cody’s Wrecker Service / Towbook",
+  "api": null
+ },
+ {
+  "name": "Richmond",
+  "group": "City",
+  "label": "Richmond Tow Events",
+  "scope": "City tow reports entered by towing companies and listed for 14 days.",
+  "note": "Compare the vehicle description, tow time and partial identifiers. Confirm the listed pickup lot by phone. The online listing could not be verified.",
+  "status": "Unverified",
+  "contacts": [
+   [
+    "Public safety non-emergency",
+    "804-646-5100",
+    ""
+   ]
+  ],
+  "inputs": "Browse tow events",
+  "alias": "rva",
+  "links": [],
+  "added": "2026-12-14",
+  "id": "us-va-richmond",
+  "state": "VA",
+  "agency": "https://rva.gov/index.php/911/towed-vehicles",
+  "url": "https://apps.richmondgov.com/applications/towviewing",
+  "provider": "City of Richmond",
+  "api": null
+ },
+ {
+  "name": "New Haven",
+  "group": "City",
+  "label": "Parking Enforcement tows",
+  "scope": "Parking Enforcement tows recorded in New Haven ticket notes.",
+  "note": "Follow Citizen Connect on the city page and search by plate. Look in the ticket notes for the towing company. This is a local service, separate from the planned statewide portal.",
+  "status": "Unverified",
+  "contacts": [
+   [
+    "New Haven Police",
+    "203-946-6316",
+    ""
+   ]
+  ],
+  "inputs": "Plate per city guidance",
+  "alias": "",
+  "links": [],
+  "added": "2026-12-14",
+  "id": "us-ct-new-haven",
+  "state": "CT",
+  "agency": "https://www.newhavenct.gov/government/departments-divisions/transportation-traffic-parking/parking-enforcement/got-booted-or-towed",
+  "url": null,
+  "provider": "New Haven Citizen Connect",
+  "api": null
+ },
+ {
+  "name": "Prince George’s County",
+  "group": "County",
+  "label": "Vehicle Tow Inquiry",
+  "scope": "Tow reports in the Prince George’s County inquiry system.",
+  "note": "If no record appears or you lack the tag or VIN, contact your police district. For abandoned vehicles or impounds by other agencies, call the Revenue Authority.",
+  "status": "Public lookup",
+  "contacts": [
+   [
+    "Revenue Authority · abandoned or non-PGPD impounds",
+    "301-772-2060",
+    ""
+   ],
+   [
+    "Hyattsville · police district",
+    "301-699-2630",
+    ""
+   ],
+   [
+    "Bowie · police district",
+    "301-390-2100",
+    ""
+   ],
+   [
+    "Palmer Park · police district",
+    "301-772-4901",
+    ""
+   ],
+   [
+    "Oxon Hill · police district",
+    "301-476-4900",
+    ""
+   ],
+   [
+    "Clinton · police district",
+    "301-856-3130",
+    ""
+   ],
+   [
+    "Beltsville · police district",
+    "301-937-0910",
+    ""
+   ],
+   [
+    "Fort Washington · police district",
+    "301-292-5300",
+    ""
+   ],
+   [
+    "Westphalia · police district",
+    "301-516-5200",
+    ""
+   ]
+  ],
+  "inputs": "Tag and state or VIN",
+  "alias": "prince georges pg county pgpd Hyattsville Bowie Palmer Park Oxon Hill Clinton Beltsville Fort Washington Westphalia",
+  "links": [],
+  "added": "2026-12-14",
+  "id": "us-md-prince-georges-county",
+  "state": "MD",
+  "agency": "https://www.princegeorgescountymd.gov/news-events/news/vehicle-tow-inquiry",
+  "url": "https://towinquiry.princegeorgescountymd.gov/",
+  "provider": "Vehicle Tow Inquiry",
+  "api": null
+ },
+ {
+  "name": "Washington",
+  "group": "City",
+  "label": "District Towed Vehicle Locator",
+  "scope": "District tow inquiries. Online access is unverified.",
+  "note": "Call dispatch if the locator does not open. Enter the tag or VIN without spaces. Without either, call 311 or the outside-area number.",
+  "status": "Access limited",
+  "contacts": [
+   [
+    "Towing Control Dispatch",
+    "202-541-6083",
+    ""
+   ],
+   [
+    "311 from outside the 202 area",
+    "202-737-4404",
+    ""
+   ]
+  ],
+  "inputs": "Plate and issuer or VIN per District guidance",
+  "alias": "washington dc district of columbia dpw",
+  "links": [],
+  "added": "2026-12-14",
+  "id": "us-dc-washington-towed-vehicle-locator",
+  "state": "DC",
+  "agency": "https://dmv.dc.gov/page/locate-towed-vehicle",
+  "url": "https://250.dc.gov/page/towed-vehicle-locator",
+  "provider": "District Towed Vehicle Locator",
+  "api": null
+ },
+ {
+  "name": "Oakland",
+  "group": "City",
+  "label": "Auto Plus Towing",
+  "scope": "Oakland tows reported by Auto Plus Towing.",
+  "note": "Call Auto Plus to confirm the pickup address, hours and charges before traveling. Other towing companies may not appear.",
+  "status": "Public lookup",
+  "contacts": [
+   [
+    "Auto Plus Towing · office",
+    "510-261-8199",
+    "733 Kevin Court, Oakland, CA 94621"
+   ]
+  ],
+  "inputs": "Plate or VIN",
+  "alias": "auto plus omadi",
+  "links": [
+   [
+    "Auto Plus Towing",
+    "https://www.oaklandautoplustowing.com/"
+   ]
+  ],
+  "added": "2026-12-15",
+  "id": "us-ca-oakland",
+  "state": "CA",
+  "agency": "https://www.oaklandca.gov/Public-Safety-Streets/Parking-Vehicles/Towed-Vehicles",
+  "url": "https://apt.omadi.com/list/views/217",
+  "provider": "Auto Plus Towing / Omadi",
+  "api": null
+ },
+ {
+  "name": "San Antonio",
+  "group": "City",
+  "label": "San Antonio impound facility",
+  "scope": "San Antonio police impounds handled by Alanis Wrecker Service.",
+  "note": "Call Alanis to confirm the vehicle is at the Growdon Road facility and ask what you need for release.",
+  "status": "Public lookup",
+  "contacts": [
+   [
+    "Alanis Wrecker Service",
+    "210-881-8440",
+    "3625 Growdon Rd, San Antonio, TX 78227"
+   ]
+  ],
+  "inputs": "Plate and state, VIN or tow details",
+  "alias": "SAPD Alanis Growdon",
+  "links": [],
+  "added": "2026-12-15",
+  "id": "us-tx-san-antonio",
+  "state": "TX",
+  "agency": "https://www.sa.gov/Directory/Departments/SAPD/Services/Impounded-Vehicles",
+  "url": "https://search.autoreturn.com/find-vehicle",
+  "provider": "Autura / AutoReturn",
+  "api": null
+ },
+ {
+  "name": "San Francisco",
+  "group": "City",
+  "label": "City and County impound",
+  "scope": "San Francisco street tows authorized by SFMTA enforcement or San Francisco police and reported to the city impound system.",
+  "note": "Call before traveling. Some oversized vehicles go to Daly City. Ask about police clearance for SFPD tows. Online charges are estimates.",
+  "status": "Public lookup",
+  "contacts": [
+   [
+    "City impound · TEGSCO",
+    "415-865-8200",
+    "450 7th Street, San Francisco, CA 94103"
+   ]
+  ],
+  "inputs": "Plate and state, VIN or tow details",
+  "alias": "SF SFPD SFMTA TEGSCO",
+  "links": [],
+  "added": "2026-12-15",
+  "id": "us-ca-san-francisco",
+  "state": "CA",
+  "agency": "https://www.sfmta.com/getting-around/drive-park/towed-vehicles",
+  "url": "https://search.autoreturn.com/find-vehicle",
+  "provider": "Autura / AutoReturn",
+  "api": null
+ },
+ {
+  "name": "Los Angeles",
+  "group": "City",
+  "label": "Official Police Garages",
+  "scope": "City of Los Angeles impounds handled by authorized Official Police Garages.",
+  "note": "Two free searches. The garages say uploads can take up to an hour. If the vehicle is missing, call 311 or LAPD. Other Los Angeles County agencies and private tows may not appear.",
+  "status": "Public lookup",
+  "contacts": [
+   [
+    "LAPD non-emergency",
+    "877-275-5273",
+    ""
+   ]
+  ],
+  "inputs": "Plate and state or VIN",
+  "alias": "LA LAPD VIIC OPGLA",
+  "links": [
+   [
+    "Search limits and terms",
+    "https://www.opglaviic.com/TermsOfUse"
+   ]
+  ],
+  "added": "2026-12-15",
+  "id": "us-ca-los-angeles-opg",
+  "state": "CA",
+  "agency": "https://www.opglaviic.com/",
+  "url": "https://www.opglaviic.com/",
+  "provider": "OPGLA · Vehicle Information Impound Center",
+  "api": null
+ },
+ {
+  "name": "North Las Vegas",
+  "group": "Provider",
+  "label": "Quality Towing",
+  "scope": "Vehicles in Quality Towing’s inventory. This is a company search, separate from Las Vegas Metropolitan Police records.",
+  "note": "Call to confirm the pickup lot and final charges. Online prices are estimates.",
+  "status": "Public lookup",
+  "contacts": [
+   [
+    "Quality Towing",
+    "702-649-5711",
+    "2024 Losee Road, North Las Vegas, NV 89030"
+   ]
+  ],
+  "inputs": "Plate or VIN",
+  "alias": "VMS Vehicle Management Solutions",
+  "links": [],
+  "added": "2026-12-15",
+  "id": "us-nv-north-las-vegas-quality-towing",
+  "state": "NV",
+  "agency": "https://qualitytowing.com/search/",
+  "url": "https://www.towxchange.net/apps/PublicSearch2/FindVehicle.php?Key=193747a271f2570baeff8ab769f5ffc8280d325b",
+  "provider": "Quality Towing / towXchange",
+  "api": null
+ },
+ {
+  "name": "Plano",
+  "group": "Provider",
+  "label": "Signature Towing",
+  "scope": "Signature Towing’s inventory referral for Plano.",
+  "note": "Cornish Wrecker links to the same search identifier. Call Signature to confirm that it has your vehicle, where to pick it up and the final price.",
+  "status": "Unverified",
+  "contacts": [
+   [
+    "Signature Towing",
+    "972-423-4010",
+    "Office: 1204 Municipal, Plano, TX 75074"
+   ]
+  ],
+  "inputs": "Plate or VIN",
+  "alias": "united road towing",
+  "links": [],
+  "added": "2026-12-15",
+  "id": "us-tx-plano-signature-towing",
+  "state": "TX",
+  "agency": "https://signaturetowing.com/search.php",
+  "url": "https://www.towxchange.net/apps/PublicSearch/FindVehicle.php?CompanyInfo=%87P%90%DE%A9%3B%87%A7&iframe=true&iShowCallImages=false",
+  "provider": "Signature Towing / towXchange",
+  "api": null
+ },
+ {
+  "name": "Fort Worth",
+  "group": "Provider",
+  "label": "Cornish Wrecker Service",
+  "scope": "Cornish Wrecker Service only. For the city rotation, use the separate Fort Worth Auto Pound listing.",
+  "note": "Call dispatch first. The provider’s embedded search may not load and shares a search identifier with Signature Towing. Confirm pickup and fees by phone.",
+  "status": "Unverified",
+  "contacts": [
+   [
+    "Cornish Wrecker Service",
+    "817-535-6565",
+    "Office: 2557 S. Riverside Dr., Fort Worth, TX 76104"
+   ]
+  ],
+  "inputs": "Call dispatch",
+  "alias": "ft worth united road towing",
+  "links": [],
+  "added": "2026-12-15",
+  "id": "us-tx-fort-worth-cornish-wrecker",
+  "state": "TX",
+  "agency": "https://www.cornishwrecker.com/search.php",
+  "url": null,
+  "provider": "Cornish Wrecker / towXchange",
+  "api": null
+ },
+ {
+  "name": "Kansas City",
+  "group": "City",
+  "label": "City tow reports",
+  "scope": "Public and private tows reported to Autura in Kansas City, Missouri.",
+  "note": "Select Missouri and Kansas City for a tow details search. Call police for a missing report. Private tows may go to other lots.",
+  "status": "Public lookup",
+  "contacts": [
+   [
+    "KCMO Public Tow Lot",
+    "816-513-0688",
+    "7750 E. Front Street, Kansas City, MO 64120"
+   ],
+   [
+    "Kansas City Police · non-emergency",
+    "816-234-5111",
+    ""
+   ]
+  ],
+  "inputs": "Plate and state, VIN or tow details",
+  "alias": "KCMO KCPD",
+  "links": [],
+  "added": "2026-12-15",
+  "id": "us-mo-kansas-city-tow-reports",
+  "state": "MO",
+  "agency": "https://www.kcmo.gov/city-hall/departments/public-works/parking-kc/tow-services/tow-bill-of-rights",
+  "url": "https://search.autoreturn.com/find-vehicle",
+  "provider": "Autura / AutoReturn",
+  "api": null
+ },
+ {
+  "name": "Skowhegan",
+  "group": "Provider",
+  "label": "201 Service",
+  "scope": "Vehicles impounded by 201 Service in the Skowhegan area.",
+  "note": "Call before traveling. If police placed a hold, obtain the ordering agency’s release first.",
+  "status": "Access limited",
+  "contacts": [
+   [
+    "201 Service",
+    "207-474-6449",
+    "22 Somerset Business Pkwy, Skowhegan, ME 04976"
+   ],
+   [
+    "Office email",
+    "info@201service.com",
+    ""
+   ]
+  ],
+  "inputs": "Plate or VIN per provider",
+  "alias": "Somerset",
+  "links": [],
+  "added": "2026-12-15",
+  "id": "us-me-skowhegan-201-service",
+  "state": "ME",
+  "agency": "https://www.201service.com/impounds",
+  "url": "https://201service.towbook.net/",
+  "provider": "201 Service / Towbook",
+  "api": null
+ },
+ {
+  "name": "Portland",
+  "group": "Provider",
+  "label": "River City Recovery",
+  "scope": "Portland-area vehicles handled by River City Recovery only.",
+  "note": "Call dispatch or request a callback on the provider’s site. Its Clackamas mailing address is not a pickup lot.",
+  "status": "Access limited",
+  "contacts": [
+   [
+    "Dispatch",
+    "503-922-0004",
+    ""
+   ]
+  ],
+  "inputs": "Plate or VIN per provider",
+  "alias": "RCR",
+  "links": [
+   [
+    "Release and pickup",
+    "https://www.rcrpdx.com/release-pickup"
+   ]
+  ],
+  "added": "2026-12-15",
+  "id": "us-or-portland-river-city-recovery",
+  "state": "OR",
+  "agency": "https://www.rcrpdx.com/find-my-vehicle",
+  "url": "https://rcr18365.towbook.net/",
+  "provider": "River City Recovery / Towbook",
+  "api": null
+ },
+ {
+  "name": "Creston",
+  "group": "Provider",
+  "label": "Diversified Towing & Recovery",
+  "scope": "Diversified’s Iowa inventory, with offices in Creston, Osceola, Stuart and De Soto.",
+  "note": "Ask dispatch which lot has the vehicle. The Creston office may not be the pickup location.",
+  "status": "Access limited",
+  "contacts": [
+   [
+    "Iowa dispatch",
+    "641-344-1510",
+    "Creston office: 1739 Commerce Rd, Creston, IA 50801"
+   ]
+  ],
+  "inputs": "Plate or VIN per provider",
+  "alias": "Osceola Stuart De Soto",
+  "links": [],
+  "added": "2026-12-15",
+  "id": "us-ia-creston-diversified-towing",
+  "state": "IA",
+  "agency": "https://diversifiedtowing.com/vehicle-locator/",
+  "url": "https://dt211674.towbook.net/",
+  "provider": "Diversified Towing & Recovery / Towbook",
+  "api": null
+ },
+ {
+  "name": "Columbus",
+  "group": "Provider",
+  "label": "Complete Impound & Recovery",
+  "scope": "Private-property tows by Complete Impound & Recovery in the Columbus area.",
+  "note": "Call if you don’t know the plate number or need the current fees. This is separate from the city impound lot.",
+  "status": "Access limited",
+  "contacts": [
+   [
+    "Complete Impound & Recovery",
+    "614-276-8500",
+    "1370 Emig Road, Columbus, OH 43223"
+   ]
+  ],
+  "inputs": "Plate per provider",
+  "alias": "CIR",
+  "links": [],
+  "added": "2026-12-15",
+  "id": "us-oh-columbus-complete-impound",
+  "state": "OH",
+  "agency": "https://completeimpound.com/vehicle-locator/",
+  "url": "https://cir17665.towbook.net/",
+  "provider": "Complete Impound & Recovery / Towbook",
+  "api": null
+ },
+ {
+  "name": "Hamilton",
+  "group": "Provider",
+  "label": "Wayne’s Garage & Towing",
+  "scope": "Vehicles held by Wayne’s in Hamilton, Ohio.",
+  "note": "For police impounds, select the agency that ordered the tow on the provider’s help page. Call the office before pickup.",
+  "status": "Access limited",
+  "contacts": [
+   [
+    "Wayne’s office",
+    "513-828-6004",
+    "1946 Fairgrove Avenue, Hamilton, OH 45011"
+   ]
+  ],
+  "inputs": "Ask the office",
+  "alias": "Waynes Butler County",
+  "links": [
+   [
+    "Office hours and directions",
+    "https://waynesgarageandtowing.com/contact/"
+   ]
+  ],
+  "added": "2026-12-15",
+  "id": "us-oh-hamilton-waynes-garage",
+  "state": "OH",
+  "agency": "https://waynesgarageandtowing.com/vehicle-help/",
+  "url": "https://waynes15797.towbook.net/",
+  "provider": "Wayne’s Garage & Towing / Towbook",
+  "api": null
+ },
+ {
+  "name": "Twin Cities",
+  "group": "Provider",
+  "label": "Twin Cities Transport & Recovery",
+  "scope": "Twin Cities Transport & Recovery impounds only. The provider excludes private-property tows.",
+  "note": "Use the full plate or VIN. Confirm which lot to visit with dispatch. For private-property tows, contact the property owner.",
+  "status": "Access limited",
+  "contacts": [
+   [
+    "Impound questions",
+    "651-642-1446",
+    ""
+   ],
+   [
+    "General service",
+    "651-642-1455",
+    ""
+   ]
+  ],
+  "inputs": "Plate or VIN per provider",
+  "alias": "TCTR St Paul Saint Paul Minneapolis Maple Grove Blaine Oakdale Plymouth White Bear Lake Crystal East Bethel St Anthony",
+  "links": [
+   [
+    "Impound dispatch",
+    "https://twincitiestransportrecovery.zendesk.com/hc/en-us/articles/44742588045467-24-7-Dispatch-Center"
+   ],
+   [
+    "Provider locations",
+    "https://tctr.com/contact/"
+   ]
+  ],
+  "added": "2026-12-15",
+  "id": "us-mn-twin-cities-transport-recovery",
+  "state": "MN",
+  "agency": "https://twincitiestransportrecovery.zendesk.com/hc/en-us/articles/37870161230107-Vehicle-Locator-Search-for-Impound",
+  "url": "https://tctr.towbook.net/",
+  "provider": "Twin Cities Transport & Recovery / Towbook",
+  "api": null
+ }
+]

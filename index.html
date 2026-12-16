@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>TowScout — Find your towed car</title><meta name="description" content="Find local tow lookups, agency contacts and impound information by city, county or state."><meta name="referrer" content="no-referrer"><link rel="icon" href="pin.svg"><link rel="stylesheet" href="style.css"><script defer src="app.js"></script></head>
+<body>
+<header><div class="wrap bar"><a class="logo" href="./"><img src="pin.svg" alt="" width="36" height="42">TowScout</a><nav aria-label="Main"><a href="#directory" id="browse">Source directory</a><button class="plain" id="how">How it works</button></nav><button id="saved" class="lined" aria-pressed="false"><i data-icon="save"></i> Saved <span id="savedCount">0</span></button><button id="mobile" aria-label="Menu" class="plain" aria-expanded="false"><i data-icon="menu"></i></button></div></header>
+<main><section class="hero" aria-label="Search by location"><div class="scene"></div><div class="wrap"><div class="intro">
+<h1>Find your<br><span>towed car.</span></h1><p>Search by location to find tow records, impound lots and the right number to call.</p>
+<form id="search" role="search"><i data-icon="pin"></i><input type="search" id="q" autocomplete="off" aria-label="City, county, state or provider" placeholder="Enter city, county, or state" maxlength="100" aria-controls="suggest" aria-expanded="false" role="combobox" aria-autocomplete="list"><button type="submit" class="primary"><i data-icon="search"></i>Search</button>
+<div id="suggest" role="listbox" hidden></div></form>
+<div class="quick">Try <button>Philadelphia</button><button>Chicago</button><button>Saint Paul</button></div>
+</div></div></section>
+<section class="wrap directory" id="directory"><div class="headline"><div><h2 id="title">Source directory</h2><p id="count" role="status">Loading sources…</p></div><div class="filters"><button class="lined" id="recent" aria-pressed="false" hidden>Recently added</button>
+<label><i data-icon="map"></i><select id="state" aria-label="Filter by state"><option value="">All states</option></select><i data-icon="down"></i></label>
+<label><i data-icon="filter"></i><select id="type" aria-label="Filter by source type"><option value="">All types</option><option>City</option><option>County</option><option>Statewide</option><option>Provider</option></select><i data-icon="down"></i></label>
+<label><select id="access" aria-label="Filter by access"><option value="">All access</option><option>Public lookup</option><option>Notices</option><option>Sign-in</option><option>Pending</option><option>Unverified</option><option>Access limited</option></select><i data-icon="down"></i></label></div></div>
+<div id="active"></div><div id="cards"></div><div class="center"><button id="more" class="lined" hidden>Show more sources</button></div>
+</section>
+<section class="help wrap" id="help"><h2>Help with a tow</h2>
+<details><summary>What if I don’t see my city?</summary><p>Check the county and state where you parked. If there’s no matching source, contact local police on their non-emergency line. For a private lot, check the posted towing signs or call the property manager.</p></details>
+<details><summary>What if a search fails or shows no match?</summary><p>An unavailable search tells you nothing about a vehicle. A successful search can still miss recent tows, private lots, police holds or relocations. Recheck your plate and state, then contact the agency that ordered the tow.</p></details>
+<details><summary>What should I confirm before going to the lot?</summary><p>Call the holder to verify the vehicle is there, the exact pickup address, release hours, holds, accepted payments, required documents and the current total. A listed office or pickup point may not be where your vehicle is stored.</p></details></section>
+</main>
+<footer><div class="wrap"><a class="logo" href="./"><img src="pin.svg" alt="" width="25" height="30">TowScout</a><span>Independent U.S. directory · Coverage varies by location.</span><button class="plain" id="privacy">Privacy &amp; sources</button></div></footer>
+<dialog aria-labelledby="modalTitle"><div id="panel"></div></dialog>
+</body></html>
