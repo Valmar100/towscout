@@ -2015,5 +2015,2459 @@
   "url": "https://tctr.towbook.net/",
   "provider": "Twin Cities Transport & Recovery / Towbook",
   "api": null
+ },
+ {
+  "id": "us-tx-houston",
+  "state": "TX",
+  "name": "Houston",
+  "group": "City",
+  "label": "Official tow lookup",
+  "scope": "Towed-vehicle lookup for Houston, TX, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "311 or 713-837-0311 Lot: Contracted vehicle storage facilities The lookup covers city-reported tows; there is no single city lot.",
+  "status": "Public lookup",
+  "url": "https://www.findmytowedcar.com",
+  "agency": "https://www.findmytowedcar.com",
+  "contacts": [
+   [
+    "Houston tow line",
+    "713-884-3131 · Tow line 713-308-8580",
+    "Contracted vehicle storage facilities"
+   ]
+  ],
+  "inputs": "See lookup",
+  "provider": null,
+  "links": [],
+  "alias": "houston",
+  "api": null
+ },
+ {
+  "id": "us-az-phoenix",
+  "state": "AZ",
+  "name": "Phoenix",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Phoenix, AZ, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call Phoenix PD Crime Stop non-emergency Lot: No single city lot verified No official online tow search was located. myPHX311 was not confirmed for tow inquiries.",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.phoenix.gov/police",
+  "contacts": [
+   [
+    "Phoenix tow line",
+    "602-262-6151",
+    "No single city lot verified"
+   ]
+  ],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "phoenix",
+  "api": null
+ },
+ {
+  "id": "us-tx-dallas",
+  "state": "TX",
+  "name": "Dallas",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Dallas, TX, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call DPD Communications; it checks the impounds file and provides the yard address Lot: DPD Auto Pound details were not verified on an official page No official online tow search was located.",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://cityofdallas.legistar.com",
+  "contacts": [],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "dallas",
+  "api": null
+ },
+ {
+  "id": "us-ca-san-jose",
+  "state": "CA",
+  "name": "San Jose",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for San Jose, CA, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call the 24/7 Vehicle Records Assistance Line (closed noon–2 PM) Lot: Contract tow companies; Auto Desk at 201 W. Mission Street Have the case number, plate, or VIN ready.",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.sjpd.org/records/towed-vehicle-information-383",
+  "contacts": [
+   [
+    "San Jose tow line",
+    "Auto Desk 408-277-4263 · Non-emergency 311 or 408-277-8900",
+    "Contract tow companies; Auto Desk at 201 W. Mission Street"
+   ]
+  ],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "san jose",
+  "api": null
+ },
+ {
+  "id": "us-fl-jacksonville",
+  "state": "FL",
+  "name": "Jacksonville",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Jacksonville, FL, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "No official city/JSO online search or tow contact was located Lot: JSO rotation tow companies Official lookup, phone, and 311 handling remain open questions.",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.usa.gov/",
+  "contacts": [],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "jacksonville",
+  "api": null
+ },
+ {
+  "id": "us-oh-columbus",
+  "state": "OH",
+  "name": "Columbus",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Columbus, OH, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call police non-emergency; 311 tow handling was not confirmed Lot: Impound lot details were not verified on an official page No official online plate search was located.",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.columbus.gov/police/",
+  "contacts": [
+   [
+    "Columbus tow line",
+    "614-645-4545 · 311: 614-645-3111",
+    "Impound lot details were not verified on an official page"
+   ]
+  ],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "columbus",
+  "api": null
+ },
+ {
+  "id": "us-nc-charlotte",
+  "state": "NC",
+  "name": "Charlotte",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Charlotte, NC, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "No official city/CMPD online search or tow contact was located Lot: Contractor lots or police holds Official lookup, phone, and 311 handling remain open questions.",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.charlottenc.gov/cmpd/Community-Involvement/Local-Ordinances",
+  "contacts": [],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "charlotte",
+  "api": null
+ },
+ {
+  "id": "us-ok-oklahoma-city",
+  "state": "OK",
+  "name": "Oklahoma City",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Oklahoma City, OK, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "No official online search or tow contact was located Lot: Contracted zone wrecker services No single published lot was verified.",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://okc.primegov.com",
+  "contacts": [],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "oklahoma city",
+  "api": null
+ },
+ {
+  "id": "us-tn-nashville",
+  "state": "TN",
+  "name": "Nashville",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Nashville, TN, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "No official nashville.gov online search was located Lot: Impound details were not verified on an official page hubNashville/311 tow handling was not confirmed.",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.usa.gov/",
+  "contacts": [],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "nashville",
+  "api": null
+ },
+ {
+  "id": "us-tn-memphis",
+  "state": "TN",
+  "name": "Memphis",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Memphis, TN, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "No official online search or tow contact was located Lot: Impound details were not verified on an official page Memphis 311 tow handling was not confirmed.",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.usa.gov/",
+  "contacts": [],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "memphis",
+  "api": null
+ },
+ {
+  "id": "us-ky-louisville",
+  "state": "KY",
+  "name": "Louisville",
+  "group": "City",
+  "label": "Official tow lookup",
+  "scope": "Towed-vehicle lookup for Louisville, KY, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "LMPD published a plate/VIN Towed Vehicle Search; destination was not resolved in this research pass Lot: LMPD Impound Lot · Frankfort Avenue location Lookup is partially verified from an official 2022 LMPD release. Current police non-emergency was not verified.",
+  "status": "Public lookup",
+  "url": "https://bit.ly/3LflHs4",
+  "agency": "https://louisville-police.org/DocumentCenter/View/2748/September-15-2022---LMPD-Tow-Lot-Amnesty---2nd-Week",
+  "contacts": [
+   [
+    "Louisville tow line",
+    "Impound retrieval 502-574-7078",
+    "LMPD Impound Lot · Frankfort Avenue location"
+   ]
+  ],
+  "inputs": "See lookup",
+  "provider": null,
+  "links": [],
+  "alias": "louisville",
+  "api": null
+ },
+ {
+  "id": "us-mi-detroit",
+  "state": "MI",
+  "name": "Detroit",
+  "group": "City",
+  "label": "Official tow lookup",
+  "scope": "Towed-vehicle lookup for Detroit, MI, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Search by vehicle information for location and status Lot: Police impound and Police Authorized Tower lots Police non-emergency and 311 handling were not confirmed.",
+  "status": "Public lookup",
+  "url": "https://www.findmytowedcar.org",
+  "agency": "https://detroitmi.gov/news/mayor-chief-announce-major-police-towing-reforms-auto-theft-victims-now-will-have-towing-and-storage",
+  "contacts": [
+   [
+    "Detroit tow line",
+    "Police Towing Impound Unit 313-596-8832",
+    "Police impound and Police Authorized Tower lots"
+   ]
+  ],
+  "inputs": "See lookup",
+  "provider": null,
+  "links": [],
+  "alias": "detroit",
+  "api": null
+ },
+ {
+  "id": "us-nm-albuquerque",
+  "state": "NM",
+  "name": "Albuquerque",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Albuquerque, NM, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call APD non-emergency or the Citizen Contact Center Lot: Not verified No official online tow search was located.",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.cabq.gov/police/documents/Reporting-Crimes.pdf",
+  "contacts": [
+   [
+    "Albuquerque tow line",
+    "505-242-2677 · 311",
+    "Not verified"
+   ]
+  ],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "albuquerque",
+  "api": null
+ },
+ {
+  "id": "us-az-tucson",
+  "state": "AZ",
+  "name": "Tucson",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Tucson, AZ, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Get release paperwork from TPD before visiting the tow company Lot: Impound Lobby · 1310 West Miracle Mile No official online tow search was located; contractor yards hold vehicles.",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.tucsonaz.gov/Departments/Police/Police-Services/Retrieve-an-Impounded-Vehicle",
+  "contacts": [
+   [
+    "Tucson tow line",
+    "311 · Impound questions 520-791-4440",
+    "Impound Lobby · 1310 West Miracle Mile"
+   ]
+  ],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "tucson",
+  "api": null
+ },
+ {
+  "id": "us-fl-miami",
+  "state": "FL",
+  "name": "Miami",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Miami, FL, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Miami PD Wrecker Detail maintains towing logs, but no public search was found Lot: Impound details were not verified on an official page Official tow contact and 311 handling remain open questions.",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://miami-police.org/",
+  "contacts": [],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "miami",
+  "api": null
+ },
+ {
+  "id": "us-oh-cleveland",
+  "state": "OH",
+  "name": "Cleveland",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Cleveland, OH, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "No official online search or public tow contact was located Lot: CPD Vehicle Impound Unit; public lot details not verified 311 tow handling remains an open question.",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.clevelandohio.gov",
+  "contacts": [],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "cleveland",
+  "api": null
+ },
+ {
+  "id": "us-va-virginia-beach",
+  "state": "VA",
+  "name": "Virginia Beach",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Virginia Beach, VA, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "No official city tow lookup or recommended process was located Lot: Not verified Online lookup, phone, 311 handling, and lot details remain open questions.",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.usa.gov/",
+  "contacts": [],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "virginia beach",
+  "api": null
+ },
+ {
+  "id": "us-nc-raleigh",
+  "state": "NC",
+  "name": "Raleigh",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Raleigh, NC, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "No official city tow lookup was located Lot: Private contractor yards; details not verified The NC Highway Patrol has a separate state-level search for Highway Patrol tows, not city tows.",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.usa.gov/",
+  "contacts": [],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "raleigh",
+  "api": null
+ },
+ {
+  "id": "us-ca-long-beach",
+  "state": "CA",
+  "name": "Long Beach",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Long Beach, CA, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call the police non-emergency line; no official online search was verified Lot: City of Long Beach Towing Operations & Vehicle Storage Facility, 3111 E. Willow Street, Long Beach, CA · hours Mon–Fri 8:00 AM–5:00 PM, Sat 8:00 AM–4:00 PM, closed Sun/holidays No official online tow search was located. The city’s Towing & Lien Sales page mentions a “Find My Towed Car Website,” but no direct lookup URL could be verified. Auction: Unclaimed vehicles are handled through the city’s Towing and Lien Sales process — see the official source link",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.longbeach.gov/finance/services-and-permits/towing-and-lien-sales/",
+  "contacts": [
+   [
+    "Long Beach tow line",
+    "562.435.6711 non-emergency",
+    "City of Long Beach Towing Operations & Vehicle Storage Facility, 3111 E. Willow Street, Long Beach, CA · hours Mon–Fri 8:00 AM–5:00 PM, Sat 8:00 AM–4:00 PM, closed Sun/holidays"
+   ]
+  ],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "long beach",
+  "api": null
+ },
+ {
+  "id": "us-la-new-orleans",
+  "state": "LA",
+  "name": "New Orleans",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for New Orleans, LA, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call NOPD non-emergency; no official online search was verified Lot: City Auto Impound Lot, 400 N. Claiborne Ave., New Orleans, LA 70112 · (504) 658-8284, Monday–Friday No official online tow search was located.",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://nola.gov/next/nopd/contact/",
+  "contacts": [
+   [
+    "New Orleans tow line",
+    "(504) 821-2222 non-emergency/police reports",
+    "City Auto Impound Lot, 400 N. Claiborne Ave., New Orleans, LA 70112 · (504) 658-8284, Monday–Friday"
+   ]
+  ],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "new orleans",
+  "api": null
+ },
+ {
+  "id": "us-fl-tampa",
+  "state": "FL",
+  "name": "Tampa",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Tampa, FL, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call Tampa PD non-emergency; no official online tow lookup was located Lot: Tampa Police Department Vehicle Impound Lot · phone (813) 242-5328 · street address unverified No official online tow lookup was located. The impound lot street address is unverified — confirm it by phone before going.",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.usa.gov/",
+  "contacts": [
+   [
+    "Tampa tow line",
+    "Police non-emergency (813) 231-6130 · Impound lot (813) 242-5328",
+    "Tampa Police Department Vehicle Impound Lot · phone (813) 242-5328 · street address unverified"
+   ]
+  ],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "tampa",
+  "api": null
+ },
+ {
+  "id": "us-ok-tulsa",
+  "state": "OK",
+  "name": "Tulsa",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Tulsa, OK, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call Tulsa PD non-emergency; no official online tow lookup was located Lot: Impound lot details are not published on official sources found — unverified No official online tow lookup was located.",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.usa.gov/",
+  "contacts": [
+   [
+    "Tulsa tow line",
+    "Police non-emergency 918-596-9222",
+    "Impound lot details are not published on official sources found — unverified"
+   ]
+  ],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "tulsa",
+  "api": null
+ },
+ {
+  "id": "us-tx-arlington",
+  "state": "TX",
+  "name": "Arlington",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Arlington, TX, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call Arlington PD non-emergency; no official online tow lookup was located Lot: Impound lot details are not published on official sources found — unverified No official online tow lookup was located.",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.arlingtontx.gov/City-Services/Public-Safety/Police-Department/Police-Records/File-a-Police-Report-Online",
+  "contacts": [
+   [
+    "Arlington tow line",
+    "Police non-emergency (817) 274-4444",
+    "Impound lot details are not published on official sources found — unverified"
+   ]
+  ],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "arlington",
+  "api": null
+ },
+ {
+  "id": "us-ak-anchorage",
+  "state": "AK",
+  "name": "Anchorage",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Anchorage, AK, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call APD dispatch at 786-8500 or 3-1-1; APD uses rotational tow partners Lot: Not verified — no single city lot verified No official online tow search was located. APD FAQ covers towing but lists no impound-lot address.",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.anchoragepolice.com/faq",
+  "contacts": [
+   [
+    "Anchorage tow line",
+    "907-786-8900 · Dispatch 786-8500 or 3-1-1",
+    "Not verified — no single city lot verified"
+   ]
+  ],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "anchorage",
+  "api": null
+ },
+ {
+  "id": "us-al-birmingham",
+  "state": "AL",
+  "name": "Birmingham",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Birmingham, AL, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call Birmingham Police Department; no impound/tow page was found on the official site Lot: Not verified No official online tow search or lot was verified.",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://police.birminghamal.gov/",
+  "contacts": [
+   [
+    "Birmingham tow line",
+    "(205) 254-1700",
+    "Not verified"
+   ]
+  ],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "birmingham",
+  "api": null
+ },
+ {
+  "id": "us-ar-little-rock",
+  "state": "AR",
+  "name": "Little Rock",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Little Rock, AR, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Contact Fleet Services Vehicle Storage Facility; vehicles are directed there by Little Rock PD Lot: Vehicle Storage Facility · 7801 Jamison Road, Little Rock, AR 72209 No official online tow search was located.",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://littlerock.gov/government/city-departments/fleet-services/faq-vehicle-storage/",
+  "contacts": [
+   [
+    "Little Rock tow line",
+    "501.918.4260",
+    "Vehicle Storage Facility · 7801 Jamison Road, Little Rock, AR 72209"
+   ]
+  ],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "little rock",
+  "api": null
+ },
+ {
+  "id": "us-ct-hartford",
+  "state": "CT",
+  "name": "Hartford",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Hartford, CT, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call non-emergency police dispatch or 311 for city services Lot: Not verified No official online tow search or impound page was verified.",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.hartfordct.gov/files/assets/public/v/1/mayors-office/community-engagement/ce-documents/resident-guides/one-hartford-fall-winter-booklet-2018-english.pdf",
+  "contacts": [
+   [
+    "Hartford tow line",
+    "(860) 757-4000 · 311 / (860) 757-9311",
+    "Not verified"
+   ]
+  ],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "hartford",
+  "api": null
+ },
+ {
+  "id": "us-de-wilmington",
+  "state": "DE",
+  "name": "Wilmington",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Wilmington, DE, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call Wilmington Police non-emergency; no online tow search was found Lot: Not verified No official online tow search or impound page was verified.",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.wilmingtonde.gov/government/city-departments/department-of-police",
+  "contacts": [
+   [
+    "Wilmington tow line",
+    "(302) 654-5151",
+    "Not verified"
+   ]
+  ],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "wilmington",
+  "api": null
+ },
+ {
+  "id": "us-hi-honolulu",
+  "state": "HI",
+  "name": "Honolulu",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Honolulu, HI, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call Motor Vehicle Control at (808) 768-2530 or the number on your unclaimed-vehicle letter Lot: Not verified No official online tow search was located; city page covers claiming towed and unclaimed vehicles.",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.honolulu.gov/csd/junk-a-vehicle/",
+  "contacts": [
+   [
+    "Honolulu tow line",
+    "(808) 768-2530",
+    "Not verified"
+   ]
+  ],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "honolulu",
+  "api": null
+ },
+ {
+  "id": "us-ia-des-moines",
+  "state": "IA",
+  "name": "Des Moines",
+  "group": "City",
+  "label": "Official tow lookup",
+  "scope": "Towed-vehicle lookup for Des Moines, IA, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Use the city-linked Crow Tow online tracking; call Crow Tow to confirm before visiting Lot: Crow Tow · 826 SE 21st Street, Des Moines, IA 50317 Des Moines PD impounds are towed to Crow Tow, which provides the linked tracking system.",
+  "status": "Public lookup",
+  "url": "https://crowtow9681.towbook.net",
+  "agency": "https://www.dsm.city/departments/police/vehicle_impound_and_retrieval_information.php",
+  "contacts": [
+   [
+    "Des Moines tow line",
+    "515-276-9869",
+    "Crow Tow · 826 SE 21st Street, Des Moines, IA 50317"
+   ]
+  ],
+  "inputs": "See lookup",
+  "provider": null,
+  "links": [],
+  "alias": "des moines",
+  "api": null
+ },
+ {
+  "id": "us-id-boise",
+  "state": "ID",
+  "name": "Boise",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Boise, ID, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call Vehicle Impounds or non-emergency dispatch to identify the towing company, then contact that company for release Lot: City impound lot mentioned on city page; address not verified No official online tow search was verified.",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.CityOfBoise.org/departments/planning-and-development-services/code-compliance/towed-and-impounded-vehicles/impound-compliance-faq/",
+  "contacts": [
+   [
+    "Boise tow line",
+    "(208) 570-6120 · Non-emergency (208) 377-6790",
+    "City impound lot mentioned on city page; address not verified"
+   ]
+  ],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "boise",
+  "api": null
+ },
+ {
+  "id": "us-ms-jackson",
+  "state": "MS",
+  "name": "Jackson",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Jackson, MS, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "No official city tow lookup or recommended process was located Lot: Not verified Official lookup, phone, and lot details remain open questions.",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.usa.gov/",
+  "contacts": [],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "jackson",
+  "api": null
+ },
+ {
+  "id": "us-ne-omaha",
+  "state": "NE",
+  "name": "Omaha",
+  "group": "City",
+  "label": "Official tow lookup",
+  "scope": "Towed-vehicle lookup for Omaha, NE, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Search by VIN (preferred) or license plate on the Omaha PD Impound Lot Vehicle Search Lot: Omaha Impound Lot; address not verified on the search page Fees shown in the search are updated daily; see the linked FAQ for the release process.",
+  "status": "Public lookup",
+  "url": "https://police.cityofomaha.org/omaha-impound-lot/omaha-impound-lot-vehicle-search",
+  "agency": "https://police.cityofomaha.org/omaha-impound-lot/omaha-impound-lot-vehicle-search",
+  "contacts": [],
+  "inputs": "See lookup",
+  "provider": null,
+  "links": [],
+  "alias": "omaha",
+  "api": null
+ },
+ {
+  "id": "us-nj-newark",
+  "state": "NJ",
+  "name": "Newark",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Newark, NJ, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Contact Newark PD Auto Squad at 22 Franklin Street for tow/recovery releases, or call non-emergency Lot: Not verified — 22 Franklin Street is the police facility, not a verified impound lot No official online tow search was verified.",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://local.nixle.com/alert/7417072/",
+  "contacts": [
+   [
+    "Newark tow line",
+    "(973) 733-6000",
+    "Not verified — 22 Franklin Street is the police facility, not a verified impound lot"
+   ]
+  ],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "newark",
+  "api": null
+ },
+ {
+  "id": "us-ri-providence",
+  "state": "RI",
+  "name": "Providence",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Providence, RI, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call Providence Police non-emergency line Lot: Not verified No official online tow search or impound page was verified.",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://ppd.providenceri.gov/",
+  "contacts": [
+   [
+    "Providence tow line",
+    "401-272-3121",
+    "Not verified"
+   ]
+  ],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "providence",
+  "api": null
+ },
+ {
+  "id": "us-sc-columbia",
+  "state": "SC",
+  "name": "Columbia",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Columbia, SC, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "For parking-ticket tows, pay at Parking Services, 820 Washington Street, then get a release form from Columbia PD, 1 Justice Square; police name the towing company case-by-case Lot: Not verified — towing company identified case-by-case by police No official online tow search was located; program page covers parking-ticket impounds.",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://parking.columbiasc.gov/vehicle-towing-program/",
+  "contacts": [],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "columbia",
+  "api": null
+ },
+ {
+  "id": "us-ut-salt-lake-city",
+  "state": "UT",
+  "name": "Salt Lake City",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Salt Lake City, UT, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Use the Utah DMV “Look up impound” service listed on dmv.utah.gov for state impound lookups Lot: Not verified — state search returns the yard for a specific vehicle No exact city-only online search URL was verified; the state DMV lists an impound lookup service.",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.usa.gov/",
+  "contacts": [],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "salt lake city",
+  "api": null
+ },
+ {
+  "id": "us-wv-charleston",
+  "state": "WV",
+  "name": "Charleston",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Charleston, WV, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call Charleston Police Department; no tow/impound page was found Lot: Not verified No official online tow search was verified.",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.charlestonwv.gov/government/city-departments/police",
+  "contacts": [
+   [
+    "Charleston tow line",
+    "(304) 348-6460",
+    "Not verified"
+   ]
+  ],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "charleston",
+  "api": null
+ },
+ {
+  "id": "us-me-portland",
+  "state": "ME",
+  "name": "Portland",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Portland, ME, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call Portland Police non-emergency; snow-ban tows now go to the towing company’s own lot Lot: Private tow-company lots — the city no longer operates its own impound lot No official online tow search was located. The city’s official snow-ban page lists no phone; 207-874-8575 is the best-supported non-emergency number.",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://page.alertsense.com/content/1680/114818",
+  "contacts": [
+   [
+    "Portland tow line",
+    "207-874-8575",
+    "Private tow-company lots — the city no longer operates its own impound lot"
+   ]
+  ],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "portland",
+  "api": null
+ },
+ {
+  "id": "us-mt-billings",
+  "state": "MT",
+  "name": "Billings",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Billings, MT, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call Billings Police non-emergency; no tow/impound page was found on the official site Lot: Not verified No official online tow search or impound lot was verified.",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://billingsmt.gov/1911/Hours",
+  "contacts": [
+   [
+    "Billings tow line",
+    "Non-emergency (406) 657-8200 · Records (406) 657-8460",
+    "Not verified"
+   ]
+  ],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "billings",
+  "api": null
+ },
+ {
+  "id": "us-nh-manchester",
+  "state": "NH",
+  "name": "Manchester",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Manchester, NH, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Snow-emergency tows go to the city impound lot; call police non-emergency for other tows Lot: City Vehicle Impound Lot · adjacent to the Bridge Street entrance to Derryfield Park No official online tow search was located. Fees: Snow-emergency impound: $200 cash within 24 hours (fees subject to change, per city page) Bring: Proof of ownership",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.manchesternh.gov/Departments/Streets-and-Sidewalks/Snow/Winter-Parking",
+  "contacts": [
+   [
+    "Manchester tow line",
+    "Police non-emergency 603-668-8711",
+    "City Vehicle Impound Lot · adjacent to the Bridge Street entrance to Derryfield Park"
+   ]
+  ],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "manchester",
+  "api": null
+ },
+ {
+  "id": "us-nd-fargo",
+  "state": "ND",
+  "name": "Fargo",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Fargo, ND, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Contact Fargo Moorhead Towing, the city’s contracted towing service (open 24/7), to arrange return of an impounded vehicle Lot: City impound lot · 715 17th St. N All police-authority impounds are stored at the city lot. Fees: Minimum $125 tow + $25 release fee + $20/day storage (city-published) Bring: Confirm required ID / ownership documents by phone before you go",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://FargoND.gov/live/parking/towing-impound",
+  "contacts": [
+   [
+    "Fargo tow line",
+    "Fargo Moorhead Towing 701-850-7347 · Fargo PD Special Services 701-298-6987",
+    "City impound lot · 715 17th St. N"
+   ]
+  ],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "fargo",
+  "api": null
+ },
+ {
+  "id": "us-sd-sioux-falls",
+  "state": "SD",
+  "name": "Sioux Falls",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Sioux Falls, SD, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call Sioux Falls PD non-emergency; towed vehicles are reported to police Lot: Not verified No official online tow search was located. During snow alerts, unmoved vehicles are ticketed and then towed.",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.siouxfalls.gov/health-safety/police/police-information/online-citizen-report/faq?OC_EA_EmergencyAnnouncementList_Dismiss=b9be627c-9a64-4b23-9a41-954b7cc0f8d0",
+  "contacts": [
+   [
+    "Sioux Falls tow line",
+    "Police non-emergency 605-367-7000",
+    "Not verified"
+   ]
+  ],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "sioux falls",
+  "api": null
+ },
+ {
+  "id": "us-vt-burlington",
+  "state": "VT",
+  "name": "Burlington",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Burlington, VT, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call BPD non-emergency and choose the Parking Department option if you suspect your vehicle was towed Lot: Not verified No official online tow search was located; the Parking Department is at 645 Pine Street.",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.burlingtonvt.gov/722/BPD-Non-Emergency-Phone-Tree-Extensions",
+  "contacts": [
+   [
+    "Burlington tow line",
+    "BPD non-emergency (802) 658-2704 — press 1 for Parking",
+    "Not verified"
+   ]
+  ],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "burlington",
+  "api": null
+ },
+ {
+  "id": "us-wy-cheyenne",
+  "state": "WY",
+  "name": "Cheyenne",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Cheyenne, WY, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call Cheyenne PD dispatch non-emergency; no tow/impound page was found Lot: Not verified No official online tow search or impound lot was verified.",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.cheyennepd.org/Your-CPD/Contact",
+  "contacts": [
+   [
+    "Cheyenne tow line",
+    "Dispatch Center (307) 637-6525, Option 7",
+    "Not verified"
+   ]
+  ],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "cheyenne",
+  "api": null
+ },
+ {
+  "id": "us-ca-sacramento",
+  "state": "CA",
+  "name": "Sacramento",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Sacramento, CA, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call Sacramento PD non-emergency dispatch, 24/7, with your plate number to find out if your vehicle was towed/impounded Lot: Contract tow yards — dispatch will name the yard for your vehicle Second major California city. For 30-day impounds, owners may request a post-storage hearing: call 916-808-6135 within 10 days of the Notice of Stored Vehicle; hearing is held within 48 business hours by phone. Fees: Not published on the city page located — confirm tow, storage, and any impound charges by phone Bring: Have your license plate ready for the dispatch call; bring photo ID and proof of ownership to the yard — confirm the exact list by phone Auction: Watch for the mailed Notice of Stored Vehicle — its date starts the 10-day hearing-request window for 30-day impounds",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.cityofsacramento.gov/police/police-services/towed-vehicles",
+  "contacts": [
+   [
+    "Sacramento tow line",
+    "916-808-5471 (24/7 non-emergency dispatch)",
+    "Contract tow yards — dispatch will name the yard for your vehicle"
+   ]
+  ],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "sacramento",
+  "api": null
+ },
+ {
+  "id": "us-fl-orlando",
+  "state": "FL",
+  "name": "Orlando",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Orlando, FL, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Private-property towers must notify Orlando PD within 30 minutes at (321) 235-5300 with the storage address — call OPD non-emergency / that line and ask for the tow record for your vehicle Lot: Private tow-company storage sites — OPD notification includes the storage address for each tow Second major Florida city. No single city impound lot — Orlando tows are largely private-property and police tows to contractor yards.",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://library.municode.com/fl/orlando/codes/code_of_ordinances?nodeId=TITIICICO_CH39ORTRPACO_ARTIXTOIMVE",
+  "contacts": [
+   [
+    "Orlando tow line",
+    "321-235-5300 (OPD tow notification line in city code)",
+    "Private tow-company storage sites — OPD notification includes the storage address for each tow"
+   ]
+  ],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "orlando",
+  "api": null
+ },
+ {
+  "id": "us-fl-st-petersburg",
+  "state": "FL",
+  "name": "St. Petersburg",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for St. Petersburg, FL, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call St. Petersburg Police non-emergency at (727) 893-7780 and ask whether the vehicle was towed or impounded. Release via SPPD Information Desk, 727-893-7521 or 727-893-7555, 1301 1st Ave N, St. Petersburg, FL 33705 Lot: No single public lot — city-contracted wrecker; release via SPPD Information Desk, 1301 1st Ave N, St. Petersburg, FL 33705 No official online tow lookup — phone-only entry. No single public lot (city-contracted wrecker). Non-emergency number verified on police.stpete.org. City fees are not published; the figures above are Pinellas County maximums only, not St. Petersburg’s own fee. Verified November 24, 2026. Fees: City fees not published — no city rate table published. Pinellas County maximums ONLY (effective June 16, 2026, per pinellas.gov): Class A tow $175, daily storage $35 — these are county maximums, not St. Petersburg’s own fee",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://police.stpete.org",
+  "contacts": [
+   [
+    "St. Petersburg tow line",
+    "Police non-emergency (727) 893-7780 · SPPD Information Desk 727-893-7521 or 727-893-7555",
+    "No single public lot — city-contracted wrecker; release via SPPD Information Desk, 1301 1st Ave N, St. Petersburg, FL 33705"
+   ]
+  ],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "st. petersburg",
+  "api": null
+ },
+ {
+  "id": "us-pa-pittsburgh",
+  "state": "PA",
+  "name": "Pittsburgh",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Pittsburgh, PA, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call Pittsburgh Police non-emergency or 311 and ask for the tow / impound record Lot: Not verified Second major Pennsylvania city. No official online tow search was verified in this pass.",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.usa.gov/",
+  "contacts": [],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "pittsburgh",
+  "api": null
+ },
+ {
+  "id": "us-pa-harrisburg",
+  "state": "PA",
+  "name": "Harrisburg",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Harrisburg, PA, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call Harrisburg Police non-emergency and ask whether the vehicle was towed or impounded Lot: Not verified State-capital second city for Pennsylvania. Official details remain open questions.",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.usa.gov/",
+  "contacts": [],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "harrisburg",
+  "api": null
+ },
+ {
+  "id": "us-nc-durham",
+  "state": "NC",
+  "name": "Durham",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Durham, NC, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call Durham Police non-emergency at (919) 560-4600 and ask for the tow record — the tow log / non-emergency line tells you which company has the car Lot: No single lot — rotation wrecker list; the tow log / non-emergency line tells you which company has the car No official online tow lookup — phone-only entry. No single lot; Durham uses a rotation wrecker list. Non-emergency number verified on durhamnc.gov. Verified November 24, 2026. Fees: Not published / not verified on official sources — confirm tow, daily storage, and any release / gate fees by phone before you go",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.durhamnc.gov",
+  "contacts": [
+   [
+    "Durham tow line",
+    "Police non-emergency (919) 560-4600",
+    "No single lot — rotation wrecker list; the tow log / non-emergency line tells you which company has the car"
+   ]
+  ],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "durham",
+  "api": null
+ },
+ {
+  "id": "us-nc-winston-salem",
+  "state": "NC",
+  "name": "Winston-Salem",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Winston-Salem, NC, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call the Winston-Salem Police Telcom Unit at 336-773-7700 to report a non-emergency incident and ask whether the vehicle was towed or impounded Lot: Not published on official sources found — unverified No official online tow lookup was found on official city pages. Non-emergency number verified November 2, 2026 on the City of Winston-Salem Telcom page.",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.CityOfWS.org/1116/Telcom",
+  "contacts": [
+   [
+    "Winston-Salem tow line",
+    "Police non-emergency (Telcom) 336-773-7700",
+    "Not published on official sources found — unverified"
+   ]
+  ],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "winston-salem",
+  "api": null
+ },
+ {
+  "id": "us-ga-savannah",
+  "state": "GA",
+  "name": "Savannah",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Savannah, GA, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call Savannah Police non-emergency or 311 and ask whether the vehicle was towed or impounded Lot: Not verified Second Georgia city. No official online tow search was verified in this pass.",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.usa.gov/",
+  "contacts": [],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "savannah",
+  "api": null
+ },
+ {
+  "id": "us-al-huntsville",
+  "state": "AL",
+  "name": "Huntsville",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Huntsville, AL, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call Huntsville Police non-emergency at 256-722-7100 and ask whether the vehicle was towed or impounded Lot: Not published on official sources found — unverified Second Alabama city. No official online tow lookup was found on official city pages. Non-emergency number verified November 2, 2026 on the City of Huntsville Police Administration page.",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.huntsvilleal.gov/residents/public-safety/huntsville-police/police-operations/administration/",
+  "contacts": [
+   [
+    "Huntsville tow line",
+    "Police non-emergency 256-722-7100",
+    "Not published on official sources found — unverified"
+   ]
+  ],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "huntsville",
+  "api": null
+ },
+ {
+  "id": "us-mi-grand-rapids",
+  "state": "MI",
+  "name": "Grand Rapids",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Grand Rapids, MI, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call Grand Rapids Police non-emergency at 616-456-3400. A vehicle impounded by the city must be released through the Grand Rapids Police Department at 1 Monroe Center St NW, Grand Rapids, MI 49503 — all fees must be paid at the Police Department before release, and the storage facility cannot release a vehicle without Police Department paperwork Lot: City Vehicle Storage Facility · phone 616-456-3403 (select the impound desk prompt) · the facility’s own street address is not published on the official page — unverified No official online tow lookup was found on official city pages. Impound and release details verified November 2, 2026 on the City of Grand Rapids Vehicle Storage Facility page.",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.grandrapidsmi.gov/departments/fiscal-services/purchasing/vehicle-storage-facility/",
+  "contacts": [
+   [
+    "Grand Rapids tow line",
+    "Police non-emergency 616-456-3400 · Vehicle Storage Facility 616-456-3403",
+    "City Vehicle Storage Facility · phone 616-456-3403 (select the impound desk prompt) · the facility’s own street address is not published on the official page — unverified"
+   ]
+  ],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "grand rapids",
+  "api": null
+ },
+ {
+  "id": "us-la-baton-rouge",
+  "state": "LA",
+  "name": "Baton Rouge",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Baton Rouge, LA, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call Baton Rouge Police non-emergency or 311 and ask for the tow / impound record Lot: Not verified Second Louisiana city. No official online tow search was verified in this pass.",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.usa.gov/",
+  "contacts": [],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "baton rouge",
+  "api": null
+ },
+ {
+  "id": "us-co-colorado-springs",
+  "state": "CO",
+  "name": "Colorado Springs",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Colorado Springs, CO, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call Colorado Springs Police non-emergency and ask whether the vehicle was towed or impounded Lot: Not verified Second Colorado city. Official details remain open questions.",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.usa.gov/",
+  "contacts": [],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "colorado springs",
+  "api": null
+ },
+ {
+  "id": "us-co-aurora",
+  "state": "CO",
+  "name": "Aurora",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Aurora, CO, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call Aurora Police non-emergency and ask for the tow record — Denver-metro suburb with its own police tows Lot: Not verified Major Denver suburb. No official online tow search was verified in this pass.",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.usa.gov/",
+  "contacts": [],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "aurora",
+  "api": null
+ },
+ {
+  "id": "us-az-mesa",
+  "state": "AZ",
+  "name": "Mesa",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Mesa, AZ, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call Mesa Police non-emergency and ask whether the vehicle was towed or impounded Lot: Not verified Major Phoenix suburb — Mesa has its own police department and tow process, separate from Phoenix.",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.usa.gov/",
+  "contacts": [],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "mesa",
+  "api": null
+ },
+ {
+  "id": "us-nv-reno",
+  "state": "NV",
+  "name": "Reno",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Reno, NV, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call Reno PD non-emergency dispatch at 775-334-2677 and ask whether the vehicle was towed or impounded. Reno PD Front Desk: 775-334-2175, Mon–Fri 8:00am–5:30pm Lot: Not published on official sources — not published / unverified No official online tow lookup — phone-only entry. Impound lot and fees are not published on official sources. Verified November 16, 2026. Fees: Not published / unverified — confirm tow, daily storage, and any release / gate fees by phone before you go",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.reno.gov/police/report/start-or-update-police-report/index.php",
+  "contacts": [
+   [
+    "Reno tow line",
+    "Police non-emergency dispatch 775-334-2677 · Reno PD Front Desk 775-334-2175 (Mon–Fri 8:00am–5:30pm)",
+    "Not published on official sources — not published / unverified"
+   ]
+  ],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "reno",
+  "api": null
+ },
+ {
+  "id": "us-nv-henderson",
+  "state": "NV",
+  "name": "Henderson",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Henderson, NV, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call Henderson Police non-emergency and ask for the tow record Lot: Not verified Major Las Vegas suburb with its own police department.",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.usa.gov/",
+  "contacts": [],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "henderson",
+  "api": null
+ },
+ {
+  "id": "us-wa-tacoma",
+  "state": "WA",
+  "name": "Tacoma",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Tacoma, WA, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call Tacoma Police non-emergency and ask whether the vehicle was towed or impounded Lot: Not verified Second Washington city / Seattle suburb corridor. No official online tow search was verified in this pass.",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.usa.gov/",
+  "contacts": [],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "tacoma",
+  "api": null
+ },
+ {
+  "id": "us-wa-spokane",
+  "state": "WA",
+  "name": "Spokane",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Spokane, WA, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call Spokane Police non-emergency — 311 inside city limits, or 509-755-2489 outside city limits — and ask whether the vehicle was towed or impounded Lot: Not published on official sources — not published / unverified No official online tow lookup — phone-only entry. Impound lot is not published on official sources. The rates above are Washington State Patrol rates only (source: wsp.wa.gov/driver/commercial-vehicle-driver/tow-wrecking/) and do not apply to City of Spokane impounds. Verified November 16, 2026. Fees: Washington State Patrol (WSP) impounds ONLY — effective Oct 15, 2026–Oct 14, 2027: tow from $297/hr (Class A&E), storage $75/day. These WSP rates do NOT apply to City of Spokane impounds — City of Spokane fees are not published / unverified",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://my.spokanecity.org/police/contact/",
+  "contacts": [
+   [
+    "Spokane tow line",
+    "Police non-emergency: 311 inside city limits · 509-755-2489 outside city limits",
+    "Not published on official sources — not published / unverified"
+   ]
+  ],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "spokane",
+  "api": null
+ },
+ {
+  "id": "us-or-eugene",
+  "state": "OR",
+  "name": "Eugene",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Eugene, OR, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call Eugene Police non-emergency and ask whether the vehicle was towed or impounded Lot: Not verified Second Oregon city. Official details remain open questions.",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.usa.gov/",
+  "contacts": [],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "eugene",
+  "api": null
+ },
+ {
+  "id": "us-ne-lincoln",
+  "state": "NE",
+  "name": "Lincoln",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Lincoln, NE, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call Lincoln Police non-emergency and ask whether the vehicle was towed or impounded Lot: Not verified Second Nebraska city. Official details remain open questions.",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.usa.gov/",
+  "contacts": [],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "lincoln",
+  "api": null
+ },
+ {
+  "id": "us-ia-cedar-rapids",
+  "state": "IA",
+  "name": "Cedar Rapids",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Cedar Rapids, IA, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call Cedar Rapids Police non-emergency and ask for the tow / impound record Lot: Not verified Second Iowa city. Official details remain open questions.",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.usa.gov/",
+  "contacts": [],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "cedar rapids",
+  "api": null
+ },
+ {
+  "id": "us-ks-topeka",
+  "state": "KS",
+  "name": "Topeka",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Topeka, KS, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call Topeka Police non-emergency and ask whether the vehicle was towed or impounded Lot: Not verified Second Kansas city (state capital). Official details remain open questions.",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.usa.gov/",
+  "contacts": [],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "topeka",
+  "api": null
+ },
+ {
+  "id": "us-ar-fayetteville",
+  "state": "AR",
+  "name": "Fayetteville",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Fayetteville, AR, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call Fayetteville Police non-emergency and ask whether the vehicle was towed or impounded Lot: Not verified Second Arkansas city (northwest AR). Official details remain open questions.",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.usa.gov/",
+  "contacts": [],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "fayetteville",
+  "api": null
+ },
+ {
+  "id": "us-sc-greenville",
+  "state": "SC",
+  "name": "Greenville",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Greenville, SC, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call Greenville Police non-emergency and ask whether the vehicle was towed or impounded Lot: Not verified Second South Carolina city. Official details remain open questions.",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.usa.gov/",
+  "contacts": [],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "greenville",
+  "api": null
+ },
+ {
+  "id": "us-ut-provo",
+  "state": "UT",
+  "name": "Provo",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Provo, UT, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Also try the Utah DMV “Look up impound” state service noted on the Salt Lake City card — call Provo Police non-emergency for city tows Lot: Not verified — state search returns the yard for a specific vehicle Major Utah suburb / second metro. No city-only online search was verified.",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.usa.gov/",
+  "contacts": [],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "provo",
+  "api": null
+ },
+ {
+  "id": "us-nm-santa-fe",
+  "state": "NM",
+  "name": "Santa Fe",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Santa Fe, NM, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call Santa Fe Police non-emergency and ask whether the vehicle was towed or impounded Lot: Not verified Second New Mexico city (state capital). Official details remain open questions.",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.usa.gov/",
+  "contacts": [],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "santa fe",
+  "api": null
+ },
+ {
+  "id": "us-tn-chattanooga",
+  "state": "TN",
+  "name": "Chattanooga",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Chattanooga, TN, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call Chattanooga Police non-emergency at (423) 698-2525 and ask whether the vehicle was towed or impounded. For parking-related tows, contact the Chattanooga Parking Authority at 423-648-4031 Lot: Not verified — no tow company or lot address is published on official sources Tennessee’s statewide Abandoned Vehicle Portal (abandonedvehicles.revenue.tn.gov) searches by plate/VIN, but it covers abandoned-vehicle notices statewide only — it is NOT a general lookup for all Chattanooga police tows. Parking-related tows go through the Chattanooga Parking Authority (423-648-4031); no tow company or lot address is published on official sources. Verified November 9, 2026.",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://chattanooga.gov/request-and-report/311-help-info/non-emergency-communication",
+  "contacts": [
+   [
+    "Chattanooga tow line",
+    "Police non-emergency (423) 698-2525 · Parking Authority (parking tows) 423-648-4031",
+    "Not verified — no tow company or lot address is published on official sources"
+   ]
+  ],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "chattanooga",
+  "api": null
+ },
+ {
+  "id": "us-la-shreveport",
+  "state": "LA",
+  "name": "Shreveport",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Shreveport, LA, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call Shreveport Police non-emergency at (318) 673-7300 and ask whether the vehicle was towed or impounded Lot: Not verified — not published on official sources No online tow lookup was found on official city pages — phone-only entry. Impound lot is not published on official sources. Verified November 9, 2026.",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.usa.gov/",
+  "contacts": [
+   [
+    "Shreveport tow line",
+    "Police non-emergency (318) 673-7300",
+    "Not verified — not published on official sources"
+   ]
+  ],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "shreveport",
+  "api": null
+ },
+ {
+  "id": "us-nc-greensboro",
+  "state": "NC",
+  "name": "Greensboro",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Greensboro, NC, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call Greensboro Police non-emergency at 336-373-2222 and ask whether the vehicle was towed or impounded Lot: Tow Releases at Patrol District 1 Station & Police Records · 100 Police Plaza, Greensboro, NC 27402 · 336-373-2496 · open 24 hours. No city impound lot is published on official sources. No city-run online tow lookup was found on official city pages — phone-only entry. The NC State Highway Patrol “Towed & Stored Vehicles” search (vehicle-search.ncshp.org/towed) covers only Highway Patrol tows from the last 60 days, NOT Greensboro PD tows — do not present it as a Greensboro lookup. Fees are per the City’s published fee schedule, no year claimed. Do not publish 336-373-2435 as a tow line (officially the Automobile Accident Reports line). Verified November 9, 2026. Fees: Tow $134 small / $283 large · Storage $26/day small / $73/day large · Storage beyond 30 days $13/day · Release before storage $27 · Dolly $47",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.greensboro-nc.gov/departments/police/about-gpd/locations-and-services",
+  "contacts": [
+   [
+    "Greensboro tow line",
+    "Police non-emergency 336-373-2222 · Tow Releases 336-373-2496",
+    "Tow Releases at Patrol District 1 Station & Police Records · 100 Police Plaza, Greensboro, NC 27402 · 336-373-2496 · open 24 hours. No city impound lot is published on official sources."
+   ]
+  ],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "greensboro",
+  "api": null
+ },
+ {
+  "id": "us-ky-lexington",
+  "state": "KY",
+  "name": "Lexington",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Lexington, KY, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call Lexington Police non-emergency at (859) 258-3600 and ask whether the vehicle was towed or impounded Lot: Not verified — no city impound lot is published on official sources No online tow lookup was found on lexingtonky.gov — phone-only entry. No municipal impound lot is published; private companies handle impounds. The only published rates found are a state-filed rate sheet for a private company (Metro Towing: impound $225, storage $60/day) — its status as a city contractor is unverified, so do not label it as the city impound lot. Snow-emergency tows only: Police reports desk 859-258-3563. Verified November 9, 2026.",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.lexingtonky.gov/government/departments-programs/public-safety/police/bureau-patrol",
+  "contacts": [
+   [
+    "Lexington tow line",
+    "Police non-emergency (859) 258-3600",
+    "Not verified — no city impound lot is published on official sources"
+   ]
+  ],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "lexington",
+  "api": null
+ },
+ {
+  "id": "us-wi-madison",
+  "state": "WI",
+  "name": "Madison",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Madison, WI, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call Madison Police non-emergency at 608-255-2345 and ask whether the vehicle was towed or impounded Lot: Schmidt’s Towing · 1621 Beld Street · 608-257-0505 · Must arrive before 3:30 p.m. to claim a towed vehicle · Call Court Services 608-266-4170 before pickup to confirm the amount owed and payment methods No online tow lookup was found on official city pages — phone-only entry. Do not use the parking-ticket portal as a tow lookup; it is for tickets, and a plate/VIN tow search on it was not verified. Verified November 9, 2026. Fees: Winter-parking tow $115 (plus the parking fine), published by the City · No general tow or daily storage fee is published",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.cityofmadison.com/police/traffic-parking/towed-vehicles",
+  "contacts": [
+   [
+    "Madison tow line",
+    "Police non-emergency 608-255-2345 · Schmidt’s Towing 608-257-0505",
+    "Schmidt’s Towing · 1621 Beld Street · 608-257-0505 · Must arrive before 3:30 p.m. to claim a towed vehicle · Call Court Services 608-266-4170 before pickup to confirm the amount owed and payment methods"
+   ]
+  ],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "madison",
+  "api": null
+ },
+ {
+  "id": "us-tn-knoxville",
+  "state": "TN",
+  "name": "Knoxville",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Knoxville, TN, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call Knoxville Police non-emergency at 865-215-4010 and ask whether the vehicle was towed or impounded Lot: City of Knoxville Vehicle Impoundment Lot · 3407 Vice Mayor Jack Sharp Boulevard, Knoxville, TN 37914 · 865-215-6215 The City publishes a PDF list “Current Vehicles in Our Impoundment Lot” — a list to browse, not a plate/VIN search. The Tennessee Abandoned Vehicle Portal searches plate/VIN but covers abandoned-vehicle notices only, not necessarily every KPD tow. LOT HOURS CONFLICT on official City pages: the Lot Info page says Mon–Fri 8 a.m.–11 p.m., Sat–Sun 10 a.m.–5 p.m.; the Parking Ticket FAQs say open 24/7 with releases 8 a.m.–12 midnight daily — call 865-215-6215 to confirm. Verified November 9, 2026. Fees: No fixed impound-lot tow/storage fee is published — call 865-215-6215 for the exact amount due · Published nonconsensual-tow maximums: Class A $245, Class B $320, Class C $435 · Storage max $30/day (Class A), $45/day (Class B/C) after 24 hours Bring: Government-issued photo ID, a licensed driver, proof of ownership, proof of insurance",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.knoxvilletn.gov/490/Impoundment-Lot-Info",
+  "contacts": [
+   [
+    "Knoxville tow line",
+    "Police non-emergency 865-215-4010 · Impoundment Lot 865-215-6215",
+    "City of Knoxville Vehicle Impoundment Lot · 3407 Vice Mayor Jack Sharp Boulevard, Knoxville, TN 37914 · 865-215-6215"
+   ]
+  ],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "knoxville",
+  "api": null
+ },
+ {
+  "id": "us-ca-bakersfield",
+  "state": "CA",
+  "name": "Bakersfield",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Bakersfield, CA, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call the Vehicle Release 24-Hour Information Line at 661-326-3852 and ask whether the vehicle was towed or impounded Lot: No single city impound lot address is published — vehicles are stored by contracted tow companies · Vehicle releases at BPD Headquarters, 1601 Truxtun Avenue, or Westside Substation, 1301 Buena Vista Road · Mon–Fri 8 a.m.–4 p.m. No online tow lookup was found on official city pages — phone-only entry. Verified November 9, 2026. Fees: Standard tow $101 · DUI impound $332 · Unlicensed or suspended-license impound $148 · Storage fees not published — contact the tow company",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.bakersfieldcity.us/impounded-vehicles?contentId=92c3fab3-83a4-4b69-8a75-1a467cb03c71",
+  "contacts": [
+   [
+    "Bakersfield tow line",
+    "Police non-emergency 661-327-7111 · Vehicle Release 24-Hour Information Line 661-326-3852",
+    "No single city impound lot address is published — vehicles are stored by contracted tow companies · Vehicle releases at BPD Headquarters, 1601 Truxtun Avenue, or Westside Substation, 1301 Buena Vista Road · Mon–Fri 8 a.m.–4 p.m."
+   ]
+  ],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "bakersfield",
+  "api": null
+ },
+ {
+  "id": "us-tx-corpus-christi",
+  "state": "TX",
+  "name": "Corpus Christi",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Corpus Christi, TX, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call the Police Auto Pound at (361) 857-1996 with the case number or license plate number Lot: CCPD Vehicle Impound Lot · 5485 Greenwood Dr., Corpus Christi, TX 78417 · (361) 857-1996 · Vehicle release 8:00 a.m.–5:00 p.m., 7 days a week No online tow lookup was found on official city pages — phone-only entry. The Texas TDLR tow-company inquiry searches tow companies, not vehicles — do not present it as a vehicle locator. Verified November 9, 2026. Fees: Class A (up to 10,000 lbs) normal rotation nonconsent tow $180 · Private property impound $155 · Drop fee $55 · Per-day storage rate not published (effective Oct 1, 2022)",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.corpuschristitx.gov/department-directory/police-department/fees-citations-and-permits/vehicle-impounds/",
+  "contacts": [
+   [
+    "Corpus Christi tow line",
+    "Police non-emergency (361) 886-2600 · Police Auto Pound (361) 857-1996",
+    "CCPD Vehicle Impound Lot · 5485 Greenwood Dr., Corpus Christi, TX 78417 · (361) 857-1996 · Vehicle release 8:00 a.m.–5:00 p.m., 7 days a week"
+   ]
+  ],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "corpus christi",
+  "api": null
+ },
+ {
+  "id": "us-oh-akron",
+  "state": "OH",
+  "name": "Akron",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Akron, OH, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call Akron Police Radio Room / Dispatch at (330) 375-2181 and ask whether the vehicle was towed or impounded, or call the dedicated Towed Autos line at (330) 375-2503 Lot: Not published on official sources — not published / unverified No official online tow lookup — phone-only entry. Impound lot and fees are not published on official sources. Phone numbers are from the official Akron Police Department contact list. Verified November 16, 2026. Fees: Not published / unverified — confirm tow, daily storage, and any release / gate fees by phone before you go",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://cms2.revize.com/revize/akronoh/Documents/Departments/Police/Transparency%20Hub/APD%20Contacts.pdf",
+  "contacts": [
+   [
+    "Akron tow line",
+    "Police non-emergency (Radio Room / Dispatch) (330) 375-2181 · Towed Autos (330) 375-2503",
+    "Not published on official sources — not published / unverified"
+   ]
+  ],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "akron",
+  "api": null
+ },
+ {
+  "id": "us-oh-dayton",
+  "state": "OH",
+  "name": "Dayton",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Dayton, OH, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call Dayton Police non-emergency at 937-333-2677 and ask whether the vehicle was towed or impounded. Non-crime / safekeeping tows are recovered at Sandy’s Towing; crime-related tows need a release from the Police Auto Recovery Unit first Lot: Sandy’s Towing · 1541 South Broadway Street, Dayton, OH 45417 (non-crime / safekeeping tows; lot phone and hours not published on the city page) · Crime-related releases: Dayton Police Auto Recovery Unit, Safety Building, 335 West Third Street, Dayton, OH 45402 No official online tow lookup — phone-only entry. CONFLICT on the official city page: the body text gives the Auto Recovery Unit phone as 937-333-1058 (Mon–Fri 8 a.m.–4 p.m.), while the HOURS section gives 937-333-1096 and Friday hours of 9 a.m.–4 p.m. — both numbers appear on the same page and neither can be treated as definitively correct. Verified November 22, 2026. Fees: Not published by the City of Dayton — confirm fees by phone before you go. State maximums only (Ohio Admin. Code 4901:2-24-03, not Dayton’s fee): removal capped at $144 and storage at $22/day for vehicles under 10,001 lbs Bring: Clear title / registration / memorandum title (or bill of sale if bought within 30 days; lease agreement or current registration if leased) + photo ID. A designee needs a notarized statement + copy of title/registration + the designee’s photo ID",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.daytonohio.gov/326/Towed-Vehicle-Information",
+  "contacts": [
+   [
+    "Dayton tow line",
+    "Police non-emergency 937-333-2677",
+    "Sandy’s Towing · 1541 South Broadway Street, Dayton, OH 45417 (non-crime / safekeeping tows; lot phone and hours not published on the city page) · Crime-related releases: Dayton Police Auto Recovery Unit, Safety Building, 335 West Third Street, Dayton, OH 45402"
+   ]
+  ],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "dayton",
+  "api": null
+ },
+ {
+  "id": "us-ny-syracuse",
+  "state": "NY",
+  "name": "Syracuse",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Syracuse, NY, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call Syracuse Police non-emergency at 315-442-5111 — police tows go to one of several city-licensed tow companies on rotation, and the line tells you which company has your car Lot: No single city impound lot — rotating city-licensed private tow companies. One of several: Fields Towing · 339 Riegel Street, Syracuse, NY 13206 · 315-475-2498 / 315-475-9256 · vehicle release 24 hours/day, 7 days/week (Fields must wait at least 4 hours from the tow before releasing a police-impounded vehicle) No official online tow lookup — phone-only entry. The MyBootInfo portal (syr.mybootinfo.com) lists the city’s licensed tow companies and yards but has no plate/VIN search, so it is not counted as an online lookup. CONFLICT on the official Police page: it lists the department location as 1153 W. Fayette St., but its hours note refers to the Public Safety Building at 511 South State St. (Mon–Fri 8:30 a.m.–4:30 p.m., closed weekends). Verified November 22, 2026. Fees: Not published on any official source — each tow company varies in its fees; confirm by phone before you go Bring: Vehicle registration card, vehicle title, and valid photo ID (per the city’s MyBootInfo tow portal)",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.syr.gov/Departments/Police",
+  "contacts": [
+   [
+    "Syracuse tow line",
+    "Police non-emergency 315-442-5111",
+    "No single city impound lot — rotating city-licensed private tow companies. One of several: Fields Towing · 339 Riegel Street, Syracuse, NY 13206 · 315-475-2498 / 315-475-9256 · vehicle release 24 hours/day, 7 days/week (Fields must wait at least 4 hours from the tow before releasing a police-impounded vehicle)"
+   ]
+  ],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "syracuse",
+  "api": null
+ },
+ {
+  "id": "us-ma-springfield",
+  "state": "MA",
+  "name": "Springfield",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Springfield, MA, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call the SPD Records Bureau at (413) 787-6363 for information on a towed motor vehicle, or police non-emergency at (413) 787-6300 / (413) 787-6302 Lot: Not published — no single city impound lot name, address, phone, or hours is published on official SPD or city pages No official online tow lookup — phone-only entry. The Springfield Parking Authority site covers parking-ticket payment only; it is not a tow lookup. Verified November 22, 2026. Fees: Massachusetts DPU maximums only (state maximums, not the lot’s fee): tow $132.00 maximum (up to 5 miles, + $4.40 per extra mile) · storage $35.00 maximum per 24 hours — these caps apply to police-ordered and involuntary (trespass) tows",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.springfield-ma.gov/police/divisions/records-bureau",
+  "contacts": [
+   [
+    "Springfield tow line",
+    "Police non-emergency (413) 787-6300 / (413) 787-6302 · Records Bureau (towed vehicle info) (413) 787-6363",
+    "Not published — no single city impound lot name, address, phone, or hours is published on official SPD or city pages"
+   ]
+  ],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "springfield",
+  "api": null
+ },
+ {
+  "id": "us-fl-tallahassee",
+  "state": "FL",
+  "name": "Tallahassee",
+  "group": "City",
+  "label": "Official tow lookup",
+  "scope": "Towed-vehicle lookup for Tallahassee, FL, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Use the AutoReturn “Check if Your Vehicle Has Been Towed” lookup (plate or VIN search), linked from the official TPD Towing Administration page, or call TPD non-emergency at (850) 606-5800. Tow complaints / administration: Towing Administrator (850) 891-4766 Lot: Not published — no single city lot. TPD impounds through a rotation of City contract towing companies and vehicles are stored at the towing company’s own site; the AutoReturn lookup or the Towing Administrator tells you which company holds your car A stale mirror of the TPD towing page still shows older figures (tow maximum $110.00, drop fee $55.00) — those are outdated; the live official page’s $130.00 / $65.00 figures are used here. Verified November 22, 2026. Fees: City Ordinance maximums (maximums, not the lot’s fee): tow $130.00 maximum · drop fee (hooked up, not yet removed) $65.00 · dolly $35.00 if used · storage $25.00/day, only after the first 24 hours (no storage charge in the first 24 hours) · after-hours release fee $30.00 (11 p.m.–8 a.m.) · administrative fee $45.00 + postage after 3 days if a certified letter is sent · $5.00 discount for paying in cash",
+  "status": "Public lookup",
+  "url": "https://search.autoreturn.com/find-vehicle",
+  "agency": "https://ww1.talgov.com/publicsafety/tpd-towing",
+  "contacts": [
+   [
+    "Tallahassee tow line",
+    "Police non-emergency (850) 606-5800 · Towing Administrator (850) 891-4766",
+    "Not published — no single city lot. TPD impounds through a rotation of City contract towing companies and vehicles are stored at the towing company’s own site; the AutoReturn lookup or the Towing Administrator tells you which company holds your car"
+   ]
+  ],
+  "inputs": "See lookup",
+  "provider": null,
+  "links": [],
+  "alias": "tallahassee",
+  "api": null
+ },
+ {
+  "id": "us-fl-fort-lauderdale",
+  "state": "FL",
+  "name": "Fort Lauderdale",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Fort Lauderdale, FL, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call FLPD non-emergency at (954) 764-4357. The FLPD Records Unit holds the tow slips — (954) 828-5465, Mon–Fri 8 a.m.–6 p.m. (phone 6 a.m.–11 p.m.) — and the tow slip says which Westway yard holds your car Lot: Westway Towing (FLPD’s tow company) · office 954-731-1115 · 629 NW 7th Ave, Fort Lauderdale, FL 33311 and 3681 W. Oakland Park Blvd, Lauderdale Lakes, FL 33311 · Hours not published No official online tow lookup — phone-only entry. The city’s Parking Portal is for paying / appealing parking citations only, not a tow lookup. CONFLICT: the City’s Enhancement & Compliance page lists the second Westway address as Fort Lauderdale, FL 33311, while the FLPD Records page places that same address in Lauderdale Lakes, FL 33311 — the FLPD version (Lauderdale Lakes) is used here. Verified November 22, 2026. Fees: Not published on any FLPD or City page — Broward County sets maximum nonconsent tow rates, but no exact current maximums were verified here; confirm fees by phone before you go",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.flpd.gov/about-flpd/records/",
+  "contacts": [
+   [
+    "Fort Lauderdale tow line",
+    "Police non-emergency (954) 764-4357 · FLPD Records (tow slips) (954) 828-5465 · Westway Towing 954-731-1115",
+    "Westway Towing (FLPD’s tow company) · office 954-731-1115 · 629 NW 7th Ave, Fort Lauderdale, FL 33311 and 3681 W. Oakland Park Blvd, Lauderdale Lakes, FL 33311 · Hours not published"
+   ]
+  ],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "fort lauderdale",
+  "api": null
+ },
+ {
+  "id": "us-mi-ann-arbor",
+  "state": "MI",
+  "name": "Ann Arbor",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Ann Arbor, MI, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call Washtenaw County Metro Dispatch at 734-994-2911 to verify your vehicle has been towed — dispatch staff tell you which approved towing company and lot holds your car and how to get there Lot: No single city lot published — the city uses multiple approved towing companies, open 24 hours / 7 days a week; dispatch gives you the holding company’s address No official online tow lookup — phone-only entry. Online ticket payment (Passport Portal) covers citations only and is not a tow lookup. All towing / storage fees are paid directly to the towing company. Vehicle auctions are handled by the Washtenaw County Sheriff’s Department. Verified November 22, 2026. Fees: Tow and storage dollar amounts are NOT published on the city towing page. Verified fixed fees (AAPD Policy and Procedural Order 066-002): $45 Washtenaw County fee + $40 State of Michigan fee, paid at the towing company. The $45 county fee is not assessed on private-property impounds; the $40 state fee still is Bring: Driver’s license + vehicle registration. For tows due to outstanding parking tickets, the tickets must be paid first (Police Front Desk or Larcom City Hall customer service, Mon–Thu 9 a.m.–4 p.m.)",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.a2gov.org/police-department/divisions/towing-vehicle-impounds/",
+  "contacts": [
+   [
+    "Ann Arbor tow line",
+    "Washtenaw County Metro Dispatch (tow verification / police non-emergency) 734-994-2911",
+    "No single city lot published — the city uses multiple approved towing companies, open 24 hours / 7 days a week; dispatch gives you the holding company’s address"
+   ]
+  ],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "ann arbor",
+  "api": null
+ },
+ {
+  "id": "us-ma-worcester",
+  "state": "MA",
+  "name": "Worcester",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Worcester, MA, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "To locate a towed car, call Worcester 311 — or 508-929-1300 if 311 cannot be reached by cell or VOIP Lot: Not published — tows go to rotating contractors’ storage facilities, which are not named on city pages No official online tow lookup — phone-only entry. Abandoned vehicles are stored 30 days by the tow company. CONFLICT on the official 311 page: it gives two different 311 phone hours — Mon–Fri 8 a.m.–5 p.m. at the top and Mon–Fri 7:30 a.m.–5 p.m. in the FAQ. Police page: worcesterma.gov/police. Verified November 23, 2026. Fees: Massachusetts DPU statewide maximums only (state maximums, NOT Worcester’s fees): tow $132.00 maximum · storage $35.00 per 24 hours. Abandoned-vehicle fines: $500 (first offense) / $700 (second offense)",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.worcesterma.gov/311",
+  "contacts": [
+   [
+    "Worcester tow line",
+    "Worcester 311 (or 508-929-1300 if 311 cannot be reached by cell/VOIP) · Police non-emergency (WPD Complaint Line) 508-799-8606 · WPD admin 508-799-8600",
+    "Not published — tows go to rotating contractors’ storage facilities, which are not named on city pages"
+   ]
+  ],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "worcester",
+  "api": null
+ },
+ {
+  "id": "us-or-salem",
+  "state": "OR",
+  "name": "Salem",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Salem, OR, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call police non-emergency dispatch at 503-588-6123 to find which company has your car, then get the release in person from the Salem Police Department Records Section, 503-588-6144, 333 Division St NE, Salem, OR 97301 Lot: No single public lot — Salem PD uses a rotating call list of approved tow companies; call non-emergency or Records to find which company has the vehicle No official online tow lookup — phone / in-person entry. Do not use the Marion County Sheriff’s $120 release fee — that is a different agency. Verified November 23, 2026. Fees: $150 City of Salem administrative fee payable at release (waivable for traffic hazard, recovered stolen vehicle, VIN check, criminal investigation, or vehicle left on property after an arrest). Tow and storage amounts are not published by the City Bring: Release is in person only: proof of ownership / DMV title transfer, valid driver license, and proof of insurance",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.cityofsalem.net/community/safety/police/other-police-services/get-a-release-for-a-towed-vehicle",
+  "contacts": [
+   [
+    "Salem tow line",
+    "Police non-emergency (dispatch) 503-588-6123 · Tow releases — SPD Records Section 503-588-6144",
+    "No single public lot — Salem PD uses a rotating call list of approved tow companies; call non-emergency or Records to find which company has the vehicle"
+   ]
+  ],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "salem",
+  "api": null
+ },
+ {
+  "id": "us-tx-plano",
+  "state": "TX",
+  "name": "Plano",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Plano, TX, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call Plano Police non-emergency at (972) 424-5678 and ask whether the vehicle was towed or impounded Lot: Not published on official sources found No official online tow lookup — phone-only entry. Impound lot and fees are not published. Verified November 24, 2026. Fees: Not published on any official page — confirm tow, daily storage, and any release / gate fees by phone before you go",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.usa.gov/",
+  "contacts": [
+   [
+    "Plano tow line",
+    "Police non-emergency (972) 424-5678",
+    "Not published on official sources found"
+   ]
+  ],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "plano",
+  "api": null
+ },
+ {
+  "id": "us-ca-irvine",
+  "state": "CA",
+  "name": "Irvine",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Irvine, CA, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call Irvine Police non-emergency at (949) 724-7200 and ask whether the vehicle was towed and which contracted lot has it Lot: MetroPro Road Services · 16212 Construction Circle E, Irvine, CA 92606 · 714-556-7600 (primary lot, in Irvine — office Mon–Fri 8:00 a.m.–6:00 p.m. except federal holidays; vehicle releases available 24/7) · G&W Towing · 965 W. 18th St., Costa Mesa, CA 92627 · 949-642-1252 (second vendor — this lot is in Costa Mesa, not Irvine; office staffed 24/7) No official online tow lookup — phone-only entry. Both lots are city-contracted vendors per the June 9, 2026 City Council towing agreement. Verified November 24, 2026. Fees: City-adopted fee schedule (City Council, adopted Feb 10, 2026): standard tow $221 · storage — car outside $59/day, car inside $75/day · city release fee $150 (Negligently Operated Vehicle) · after-hours release $97",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.usa.gov/",
+  "contacts": [
+   [
+    "Irvine tow line",
+    "Police non-emergency (949) 724-7200",
+    "MetroPro Road Services · 16212 Construction Circle E, Irvine, CA 92606 · 714-556-7600 (primary lot, in Irvine — office Mon–Fri 8:00 a.m.–6:00 p.m. except federal holidays; vehicle releases available 24/7) · G&W Towing · 965 W. 18th St., Costa Mesa, CA 92627 · 949-642-1252 (second vendor — this lot is in Costa Mesa, not Irvine; office staffed 24/7)"
+   ]
+  ],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "irvine",
+  "api": null
+ },
+ {
+  "id": "us-ca-stockton",
+  "state": "CA",
+  "name": "Stockton",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Stockton, CA, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call Stockton Police non-emergency at (209) 937-8377 and ask whether the vehicle was towed or impounded Lot: Not published — Stockton uses a rotating city-wide tow vendor pool; no single city impound lot is named on official pages No online tow lookup — phone-only entry. Impound lot and fees are not published. Vehicle releases are by appointment only: call (209) 937-8442 or (209) 937-8443. Verified November 30, 2026. Fees: Not published on any official page — confirm tow, daily storage, and any release / gate fees by phone before you go",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://stocktonca.gov/services/police_department/contact_us.php",
+  "contacts": [
+   [
+    "Stockton tow line",
+    "Police non-emergency (209) 937-8377",
+    "Not published — Stockton uses a rotating city-wide tow vendor pool; no single city impound lot is named on official pages"
+   ]
+  ],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "stockton",
+  "api": null
+ },
+ {
+  "id": "us-al-montgomery",
+  "state": "AL",
+  "name": "Montgomery",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Montgomery, AL, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call Montgomery Police non-emergency at 334-625-2651 and ask whether the vehicle was towed or impounded Lot: Not published on official sources found No online tow lookup — phone-only entry. Impound lot and fees are not published. Number note: another city page lists 334-241-2651 as the non-emergency line, but the city’s “Dialing 911” page — the authoritative routing page — lists 334-625-2651, the number used here. The Alabama Dept. of Revenue unclaimed/abandoned vehicle portal is not a fresh-tow lookup. Verified November 30, 2026. Fees: Not published on any official page — confirm tow, daily storage, and any release / gate fees by phone before you go",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.montgomeryal.gov/government/city-government/city-departments/emergency-communications-911/dialing-911",
+  "contacts": [
+   [
+    "Montgomery tow line",
+    "Police non-emergency 334-625-2651",
+    "Not published on official sources found"
+   ]
+  ],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "montgomery",
+  "api": null
+ },
+ {
+  "id": "us-ca-riverside",
+  "state": "CA",
+  "name": "Riverside",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Riverside, CA, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call Riverside Police non-emergency at (951) 354-2007 and ask whether the vehicle was towed or impounded Lot: No single published impound lot — rotation tow companies hold the vehicle; release requires an RPD Vehicle Release Form authorized by the Tow Coordinator (RPD Traffic Bureau) No online tow lookup — phone-only entry. Number conflict: third-party guides point to (951) 826-5700 as the non-emergency line, but the City of Riverside’s own “Who to Call” sheet lists that number as the RPD Records / general-information line, not non-emergency. (951) 354-2007 is the published non-emergency line (shared police/fire/medical dispatch); use 826-5700, the RPD Records / general line, to locate a towed vehicle. Tow and storage fees are not published — unverified third-party amounts were not included. Verified November 30, 2026. Fees: Not published on any official page — confirm tow, daily storage, and any release / gate fees by phone before you go",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.usa.gov/",
+  "contacts": [
+   [
+    "Riverside tow line",
+    "Police non-emergency (951) 354-2007 · RPD Records / general information (951) 826-5700",
+    "No single published impound lot — rotation tow companies hold the vehicle; release requires an RPD Vehicle Release Form authorized by the Tow Coordinator (RPD Traffic Bureau)"
+   ]
+  ],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "riverside",
+  "api": null
+ },
+ {
+  "id": "us-ny-yonkers",
+  "state": "NY",
+  "name": "Yonkers",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Yonkers, NY, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call Yonkers Police non-emergency at 914-377-7900 and ask whether the vehicle was towed or impounded Lot: No published impound lot address — release is handled in person at the Parking Violations Bureau, Yonkers City Hall, 40 South Broadway No online tow lookup — phone-only entry. No impound lot address is published. Verified November 30, 2026. Fees: Boot release $75 · boot replacement $475 if the boot is removed or damaged (reduced to $175 plus $20 per day from the impound date if the boot is returned completely undamaged) · $20 fee for each suspension clearance. Tow fees are “set by law” and not published — contact the tow company for the amount Bring: Release is in person only at the Parking Violations Bureau, Yonkers City Hall, 40 South Broadway — there is no online payment for a booted/towed vehicle, and you must arrive no later than 3:00 p.m. Bring a physical valid driver’s license and the vehicle registration; vehicles are released only to the registered owner or title holder, and outstanding tickets must be paid first",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.usa.gov/",
+  "contacts": [
+   [
+    "Yonkers tow line",
+    "Police non-emergency 914-377-7900 (Yonkers Police HQ, 104 South Broadway)",
+    "No published impound lot address — release is handled in person at the Parking Violations Bureau, Yonkers City Hall, 40 South Broadway"
+   ]
+  ],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "yonkers",
+  "api": null
+ },
+ {
+  "id": "us-ct-bridgeport",
+  "state": "CT",
+  "name": "Bridgeport",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Bridgeport, CT, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call Bridgeport Police non-emergency at 203-576-7671 and ask whether the vehicle was towed or impounded Lot: No resident-facing impound lot published — contracted towers from the police tow list hold vehicles at their own lots; call non-emergency to find which tower has yours No online tow lookup — phone-only entry. Non-emergency 203-576-7671 is listed on the official bridgeportct.gov police phone directory as “Non-Emergency Complaints.” Verified November 30, 2026. Fees: Snow-emergency tows: minimum $130 (per the official city snow-emergency release, January 2026). No published general police-tow or storage fee schedule — confirm all other amounts by phone before you go",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.usa.gov/",
+  "contacts": [
+   [
+    "Bridgeport tow line",
+    "Police non-emergency 203-576-7671 · Front desk 203-581-5100 · Parking Violations/Appeals (255 John St) 203-581-5287",
+    "No resident-facing impound lot published — contracted towers from the police tow list hold vehicles at their own lots; call non-emergency to find which tower has yours"
+   ]
+  ],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "bridgeport",
+  "api": null
+ },
+ {
+  "id": "us-ca-anaheim",
+  "state": "CA",
+  "name": "Anaheim",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Anaheim, CA, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call Anaheim Police dispatch at (714) 765-1900 (24 hours a day) and ask whether the vehicle was towed or impounded, and which contracted yard holds it Lot: No single published impound lot — Anaheim uses rotational contracted tow operators; call APD dispatch at (714) 765-1900 to learn which yard holds your vehicle No official online tow lookup — phone-only entry. Number note: third-party sources cite (714) 765-1999 as a non-emergency / tow-release line, but no official Anaheim page confirms it, so it is not published here. Fee note: a third-party $157 release-fee figure conflicts with the officially documented $152. Verified December 10, 2026. Fees: From official city documents, but dated — confirm current amounts by phone before you go: police impound release fee $152 (City Council Resolution, 2019; corroborated by the OC Sheriff FY 2023-24 fee comparison) · tow $200 · storage $65/day (per the 2022 city tow contract — may have been superseded)",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.usa.gov/",
+  "contacts": [
+   [
+    "Anaheim tow line",
+    "Police non-emergency / dispatch (714) 765-1900 — 24 hours a day (Anaheim PD, 425 S Harbor Blvd, Anaheim, CA 92805)",
+    "No single published impound lot — Anaheim uses rotational contracted tow operators; call APD dispatch at (714) 765-1900 to learn which yard holds your vehicle"
+   ]
+  ],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "anaheim",
+  "api": null
+ },
+ {
+  "id": "us-tx-garland",
+  "state": "TX",
+  "name": "Garland",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Garland, TX, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call Garland Police non-emergency at (972) 485-4840 and ask whether the vehicle was towed or impounded; get a release form from the Police Department first, then pay fees at the Garland Auto Pound Lot: Garland Auto Pound · 1630 Commerce St, Garland, TX 75040 · 972-205-3909 · open 24 hours a day No official online tow lookup — phone-only entry. Number note: third-party guides list the auto-pound phone as (972) 205-2428, but the official GPD page says 972-205-3909 — only the official number is published here. Hours note: the official page is internally inconsistent on GPD Service Desk hours (Mon–Fri vs 7 days, 8 a.m.–7 p.m.). Verified December 10, 2026. Fees: Not published on official pages — confirm tow, daily storage, and any release / gate fees by phone before you go Bring: Get a release form from the Police Department first: Police Property Unit, 2309 Forest Lane, 972-205-3435, Mon–Fri 8 a.m.–5 p.m.; fallback GPD Service Desk, 1891 Forest Lane, 972-205-2018; after hours Garland Detention Center, 1900 W State St, 972-485-4890. Then pay fees at the lot. Bring a valid driver’s license and proof of insurance",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.usa.gov/",
+  "contacts": [
+   [
+    "Garland tow line",
+    "Police non-emergency (972) 485-4840 (GPD HQ, 1891 Forest Lane, Garland, TX 75042) · Garland Auto Pound 972-205-3909",
+    "Garland Auto Pound · 1630 Commerce St, Garland, TX 75040 · 972-205-3909 · open 24 hours a day"
+   ]
+  ],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "garland",
+  "api": null
+ },
+ {
+  "id": "us-az-glendale",
+  "state": "AZ",
+  "name": "Glendale",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Glendale, AZ, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call Glendale Police non-emergency at (623) 930-3000 and ask whether the vehicle was towed or impounded; only the Glendale Police Department can release a vehicle, and releases are by appointment only Lot: Tow company named on the official page: Western Towing, (623) 487-9466 — the tow company cannot release a vehicle without GPD paperwork No official online tow lookup — phone-only entry. Only the Glendale Police Department can release a vehicle — the tow company cannot release without GPD paperwork. Verified December 10, 2026. Fees: Administrative fee $150, paid by cashier’s check or money order only · storage maximum $25/day (verified on the official Glendale page) Bring: Releases are by appointment only through the Towing Administrator, (623) 930-3255, Mon–Fri 8 a.m.–4 p.m., 6835 N 57th Dr, Glendale, AZ 85301. Vehicles impounded under ARS §28-3511 are held 20 days before release",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.usa.gov/",
+  "contacts": [
+   [
+    "Glendale tow line",
+    "Police non-emergency (623) 930-3000 · Towing Administrator (623) 930-3255, Mon–Fri 8 a.m.–4 p.m. (GPD Main Station, 6835 N 57th Dr, Glendale, AZ 85301)",
+    "Tow company named on the official page: Western Towing, (623) 487-9466 — the tow company cannot release a vehicle without GPD paperwork"
+   ]
+  ],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "glendale",
+  "api": null
+ },
+ {
+  "id": "us-nc-fayetteville",
+  "state": "NC",
+  "name": "Fayetteville",
+  "group": "City",
+  "label": "Official tow lookup",
+  "scope": "Towed-vehicle lookup for Fayetteville, NC, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Use the official FPD-linked online search at findmytowedcar.org (plate or VIN search), or call the FPD towed-vehicle line at (910) 433-1530. For towing issues: (910) 433-1060 Lot: No single published lot — vehicles go to licensed rotation storage lots, staffed 8 a.m.–5 p.m. Mon–Fri for retrieval, with a posted phone number for after-hours recovery. FPD is not involved with private-property tows Online lookup is the exact target of the Fayetteville Police Department’s own “Towed Vehicle Recovery Information” page. Verified December 10, 2026. Fees: Official city maximums (maximums, not the lot’s fee): standard tow $175 · dolly $75 · labor for recovery $45 per ¼ hour (starts 10 minutes after hook-up) · storage $25/day outdoor / $35/day indoor · after-hours lot access $50 · city administrative/dispatch fee $25 Bring: Plate or VIN, picture ID, proof of insurance in your name, current registration/title/lease. Police-hold vehicles need an FPD release first; a non-owner needs a notarized statement from the registered owner",
+  "status": "Public lookup",
+  "url": "https://www.findmytowedcar.org",
+  "agency": "https://www.fayettevillenc.gov/City-Departments/Police-Department",
+  "contacts": [
+   [
+    "Fayetteville tow line",
+    "Towed-vehicle line (910) 433-1530 · General non-emergency 910-433-1529 · Towing issues (910) 433-1060",
+    "No single published lot — vehicles go to licensed rotation storage lots, staffed 8 a.m.–5 p.m. Mon–Fri for retrieval, with a posted phone number for after-hours recovery. FPD is not involved with private-property tows"
+   ]
+  ],
+  "inputs": "See lookup",
+  "provider": null,
+  "links": [],
+  "alias": "fayetteville",
+  "api": null
+ },
+ {
+  "id": "us-ca-modesto",
+  "state": "CA",
+  "name": "Modesto",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Modesto, CA, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call Modesto PD non-emergency at 209-552-2470 and ask whether the vehicle was towed or impounded; traffic unit / impound questions: 209-572-9592 Lot: No single published lot — rotation tow companies under a city franchise. Release is in person at the main police lobby, 600 10th St, Modesto, CA 95354, during regular business hours, with the registered owner, a licensed driver, and current vehicle registration No official online tow lookup — phone-only entry. Conflict flagged: an MPD Instagram infographic lists non-emergency as 209-522-2470 (one digit different); the official city FAQ says 209-552-2470. Verified December 10, 2026. Fees: Not published on the official pages checked — a vehicle release fee is charged but the amount is not published; confirm tow, storage, and release fees by phone Bring: Registered owner, a licensed driver, and current vehicle registration — confirm the exact list by phone",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.modestogov.com/FAQ.aspx?QID=266",
+  "contacts": [
+   [
+    "Modesto tow line",
+    "Police non-emergency 209-552-2470 · Traffic unit / impound 209-572-9592 · Business office 209-572-9500",
+    "No single published lot — rotation tow companies under a city franchise. Release is in person at the main police lobby, 600 10th St, Modesto, CA 95354, during regular business hours, with the registered owner, a licensed driver, and current vehicle registration"
+   ]
+  ],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "modesto",
+  "api": null
+ },
+ {
+  "id": "us-az-scottsdale",
+  "state": "AZ",
+  "name": "Scottsdale",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Scottsdale, AZ, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call Scottsdale PD non-emergency at 480-312-5000, or the Vehicle Impound Unit at 480-312-5314. To verify which yard holds your vehicle, call All City Towing at 480-833-7278 (the city’s number for the contractor) Lot: Police tows go to All City Towing (contractor, five yards — none in Scottsdale; the city does not say which yard holds its tows, so call first). Impound hearings / early-release requests: walk-in at SPD McKellips Station, 7601 E. McKellips Road, Building A, Scottsdale, AZ 85257, Mon–Thu 8:30 a.m.–4:30 p.m. No official online tow lookup — phone-only entry. All City Towing has its own online locator, but it is a vendor site, not city-endorsed, so it is not counted as a lookup. Flagged conflicts: All City lists itself at 480-833-3200 but the city lists 480-833-7278; impound desk 480-312-8333 appears on aggregators but the official city document says 480-312-5314; impound length is 30 days per SPD documents (the “30 Day Tow Program”), not 20 days as some guides say. Verified December 10, 2026. Fees: From the City of Scottsdale Vehicle Impound Unit page: tow $65 · storage $53.50/day ordinary tow / $25.00/day impound (ARS 28-3511) — the yard should confirm which rate applies · after-hours / weekend pickup +$150 · impound hearing / administrative fee $150 by money order or cashier’s check payable to the City of Scottsdale Bring: Photo ID and proof of ownership — confirm the exact list with the Impound Unit by phone; impound hearings are walk-in at McKellips Station",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.usa.gov/",
+  "contacts": [
+   [
+    "Scottsdale tow line",
+    "Police non-emergency 480-312-5000 · Vehicle Impound Unit 480-312-5314 · Contract tower All City Towing 480-833-7278 (city’s number)",
+    "Police tows go to All City Towing (contractor, five yards — none in Scottsdale; the city does not say which yard holds its tows, so call first). Impound hearings / early-release requests: walk-in at SPD McKellips Station, 7601 E. McKellips Road, Building A, Scottsdale, AZ 85257, Mon–Thu 8:30 a.m.–4:30 p.m."
+   ]
+  ],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "scottsdale",
+  "api": null
+ },
+ {
+  "id": "us-nj-jersey-city",
+  "state": "NJ",
+  "name": "Jersey City",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Jersey City, NJ, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call Jersey City Police non-emergency at 201-547-5477 and ask whether the vehicle was towed or impounded. For parking-related tows, call the Division of Parking at 201-547-5538 (Mon–Fri 8 a.m.–5 p.m.). Parking enforcement cannot initiate tows after 10 p.m.; after 11:30 p.m., call the police non-emergency line 201-547-5477 Lot: No published lot — vehicles go to the municipal impound facility or an authorized private towing company depending on the type of tow; call first to find out which one holds your vehicle No official online tow lookup — phone-only entry. FLAG — Holland Tunnel tows are Port Authority (NY/NJ) jurisdiction, not Jersey City: release is handled by the Holland Tunnel Police Command, 13th and Provost Sts (Mon–Fri 9 a.m.–5 p.m.), and pickup is at Tumino’s Towing, 37 Emerson St, Ridgefield Park. Port Authority general line: 201-360-5000. Do not use New York City’s NYCServ lookup for a Jersey City tow — different city. Verified December 10, 2026. Fees: Not published — no fee figures are published; confirm tow, daily storage, and any release / gate fees by phone before you go",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.usa.gov/",
+  "contacts": [
+   [
+    "Jersey City tow line",
+    "Police non-emergency 201-547-5477 · Division of Parking 201-547-5538, Mon–Fri 8 a.m.–5 p.m., Two Jackson Square, 356 MLK Drive",
+    "No published lot — vehicles go to the municipal impound facility or an authorized private towing company depending on the type of tow; call first to find out which one holds your vehicle"
+   ]
+  ],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "jersey city",
+  "api": null
+ },
+ {
+  "id": "us-ga-augusta",
+  "state": "GA",
+  "name": "Augusta",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Augusta, GA, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call Richmond County Sheriff non-emergency dispatch at 706-821-1080 (24/7) and ask whether the vehicle was towed or impounded; the Records Division at 706-821-1010 can also confirm which company holds it Lot: No single published lot — vehicles go to whichever private tow company is next on the Sheriff’s rotation list; call dispatch or Records first to find out which company holds your vehicle No official online tow lookup — phone-only entry. Augusta Towing & Recovery (3059 Deans Bridge Rd) is one rotation company, not a published city lot, so it is not listed as the lot here. Verified December 10, 2026. Fees: Georgia statewide maximums for private-property tows only (Georgia DPS Maximum Rate Tariff No. 5) — these are NOT Augusta police-tow rates: tow max $228 · storage max $33/day after the first 24 hours · after-hours / gate fee max $65 · police notification fee max $26 (first 24 h) / $65 after 72 h. A police-ordered tow may be billed differently — confirm the total by phone before you go Bring: Bring a valid driver’s license, the ignition key, proof of ownership (title / registration), proof of current insurance, and payment. A vehicle on an investigative hold cannot be released until a detective lifts the hold",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.usa.gov/",
+  "contacts": [
+   [
+    "Augusta tow line",
+    "Richmond County Sheriff non-emergency dispatch 706-821-1080 (24/7) · Records Division 706-821-1010, 8:30 a.m.–5 p.m. Mon–Fri, 400 Walton Way, Augusta, GA 30901 · Sheriff main line 706-821-1000 · Augusta 311: 706-821-2300",
+    "No single published lot — vehicles go to whichever private tow company is next on the Sheriff’s rotation list; call dispatch or Records first to find out which company holds your vehicle"
+   ]
+  ],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "augusta",
+  "api": null
+ },
+ {
+  "id": "us-ca-santa-ana",
+  "state": "CA",
+  "name": "Santa Ana",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Santa Ana, CA, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call Santa Ana PD Non-Emergency Dispatch at (714) 245-8049 and ask whether the vehicle was towed or impounded, or call Impounded Vehicles / Traffic Division at (714) 245-8200. Release is in person at the Traffic Division, 60 Civic Center Plaza, Santa Ana, CA 92701, Mon–Fri 9 a.m.–4 p.m. Lot: No single published lot — rotation tow companies; the Traffic Division tells the owner which yard holds the vehicle No official online tow lookup — phone-only entry. Release is in person at the Traffic Division, 60 Civic Center Plaza, Santa Ana, CA 92701, Mon–Fri 9 a.m.–4 p.m. Verified December 10, 2026. Fees: Not published — fees are not published (figures in third-party sources conflict and are unverified); call (714) 245-8200 to confirm tow, daily storage, and any release / gate fees before you go Bring: Bring a valid driver’s license or California DMV ID plus current vehicle registration. A 30-day impound also needs a police release form",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.usa.gov/",
+  "contacts": [
+   [
+    "Santa Ana tow line",
+    "Non-Emergency Dispatch (714) 245-8049 · Impounded Vehicles / Traffic Division (714) 245-8200",
+    "No single published lot — rotation tow companies; the Traffic Division tells the owner which yard holds the vehicle"
+   ]
+  ],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "santa ana",
+  "api": null
+ },
+ {
+  "id": "us-ca-oxnard",
+  "state": "CA",
+  "name": "Oxnard",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Oxnard, CA, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call Oxnard Police non-emergency at (805) 385-7740 and ask whether the vehicle was towed or impounded. The Oxnard Police Records Unit provides vehicle release information — call Records direct at 805-385-7650 Lot: Not published on official pages checked — no impound lot is published. Police HQ / Records: 251 South ‘C’ Street, Oxnard, CA 93030 (this is the police HQ/records address, not an impound lot) No official online tow lookup found — phone-only entry. The official Vehicle Impounds page notes unlicensed-driver tows. Verified December 14, 2026. Fees: Not published on official pages checked — tow, storage, and release fees are unverified / not published; check with the agency before you go Bring: Check with the agency for what to bring before you go",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.oxnard.gov/police-department/operations/administrative-services-bureau/records-and-property-evidence",
+  "contacts": [
+   [
+    "Oxnard tow line",
+    "Police non-emergency (805) 385-7740 · Records Unit 805-385-7650, public window Mon–Fri 8 a.m.–5 p.m. (appointments strongly recommended)",
+    "Not published on official pages checked — no impound lot is published. Police HQ / Records: 251 South ‘C’ Street, Oxnard, CA 93030 (this is the police HQ/records address, not an impound lot)"
+   ]
+  ],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "oxnard",
+  "api": null
+ },
+ {
+  "id": "us-tx-amarillo",
+  "state": "TX",
+  "name": "Amarillo",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Amarillo, TX, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call Amarillo Police non-emergency at 806-378-3038 and ask whether the vehicle was towed or impounded. For a parking impoundment, visit the Court to pay all fees and the towing company for associated costs; parking questions: 806-378-4224 Lot: Not published on official pages checked — no impound lot is published; check with the agency before you go No official online tow lookup found — phone-only entry. Parking impoundment: a vehicle may be impounded with six or more civil nuisance violations in the past 12 months or $300 or more in unpaid civil penalties found parked on a public right-of-way. Verified December 14, 2026. Fees: Not published on official pages checked — tow and storage fees are unverified / not published; check with the agency before you go Bring: Check with the agency for what to bring before you go",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.amarillo.gov/contact-us/",
+  "contacts": [
+   [
+    "Amarillo tow line",
+    "Police non-emergency 806-378-3038 · Parking questions 806-378-4224",
+    "Not published on official pages checked — no impound lot is published; check with the agency before you go"
+   ]
+  ],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "amarillo",
+  "api": null
+ },
+ {
+  "id": "us-va-newport-news",
+  "state": "VA",
+  "name": "Newport News",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Newport News, VA, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call Newport News Police non-emergency at 757-247-2500 and ask whether the vehicle was towed or impounded. The NNPD Towing Enforcement Unit is the point of contact for citizen inquiries about towing operations in the city: 757-975-5173 and 757-975-5177 Lot: Not published on official pages checked — no impound lot is published; check with the agency before you go. Police HQ: 9710 Jefferson Ave (this is the police HQ address, not an impound lot) No official online tow lookup found — phone-only entry. Verified December 14, 2026. Fees: Not published on official pages checked — tow and storage fees are unverified / not published; check with the agency before you go Bring: Check with the agency for what to bring before you go",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.nnva.gov/2399/Taxi-and-Towing-Unit",
+  "contacts": [
+   [
+    "Newport News tow line",
+    "Police non-emergency 757-247-2500 · NNPD Towing Enforcement Unit 757-975-5173 and 757-975-5177",
+    "Not published on official pages checked — no impound lot is published; check with the agency before you go. Police HQ: 9710 Jefferson Ave (this is the police HQ address, not an impound lot)"
+   ]
+  ],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "newport news",
+  "api": null
+ },
+ {
+  "id": "us-tx-frisco",
+  "state": "TX",
+  "name": "Frisco",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Frisco, TX, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call Frisco Police non-emergency at 972-292-6010 and ask whether the vehicle was towed or impounded. All vehicles towed by Frisco PD are taken to LW’s Towing, (972) 625-8500 Lot: LW’s Towing · 15020 King Rd, Frisco, TX 75036 · (972) 625-8500 — all vehicles towed by Frisco PD are taken here No official online tow lookup found — phone-only entry. Verified December 21, 2026. Fees: Not published on official pages checked — tow and storage fees are unverified / not published; check with the agency before you go Bring: Check with the agency for what to bring before you go",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.friscotexas.gov/1687/File-a-Report-Online",
+  "contacts": [
+   [
+    "Frisco tow line",
+    "Police non-emergency 972-292-6010 · LW’s Towing (972) 625-8500",
+    "LW’s Towing · 15020 King Rd, Frisco, TX 75036 · (972) 625-8500 — all vehicles towed by Frisco PD are taken here"
+   ]
+  ],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "frisco",
+  "api": null
+ },
+ {
+  "id": "us-ca-huntington-beach",
+  "state": "CA",
+  "name": "Huntington Beach",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Huntington Beach, CA, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call Huntington Beach Non-Emergency Police Dispatch at (714) 960-8825 (24 hours) and ask whether the vehicle was towed or impounded. The Records Bureau handles release of stored/impounded vehicles: (714) 536-5641 Lot: Not published on official pages checked — no impound lot is published; check with the agency before you go No official online tow lookup found — phone-only entry. Number note: some official city pages also list (714) 960-8811 as a non-emergency/general police number; Non-Emergency Police Dispatch (24 hrs) is (714) 960-8825. Verified December 21, 2026. Fees: Not published on official pages checked — tow and storage fees are unverified / not published; check with the agency before you go Bring: Check with the agency for what to bring before you go",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://huntingtonbeachca.gov/departments/police/contact_us.php",
+  "contacts": [
+   [
+    "Huntington Beach tow line",
+    "Non-Emergency Police Dispatch (24 hrs) (714) 960-8825 · Records Bureau (714) 536-5641",
+    "Not published on official pages checked — no impound lot is published; check with the agency before you go"
+   ]
+  ],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "huntington beach",
+  "api": null
+ },
+ {
+  "id": "us-fl-cape-coral",
+  "state": "FL",
+  "name": "Cape Coral",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Cape Coral, FL, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call Cape Coral Police non-emergency at (239) 574-3223 and ask whether the vehicle was towed or impounded Lot: Not published on official pages checked — no impound lot is published; check with the agency before you go No official online tow lookup found — phone-only entry. Verified December 21, 2026. Fees: Not published on official pages checked — tow and storage fees are unverified / not published; check with the agency before you go Bring: Check with the agency for what to bring before you go",
+  "status": "Pending",
+  "url": null,
+  "agency": "https://www.capecoral.gov/government/contact_us.php",
+  "contacts": [
+   [
+    "Cape Coral tow line",
+    "Police non-emergency (239) 574-3223",
+    "Not published on official pages checked — no impound lot is published; check with the agency before you go"
+   ]
+  ],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "links": [],
+  "alias": "cape coral",
+  "api": null
  }
 ]
