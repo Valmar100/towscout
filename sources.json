@@ -5959,5 +5959,115 @@
     "url": "https://www.towxchange.net/apps/PublicSearch2/FindVehicle.php?Key=a4e183c5e81d61bad5fac4f75d73d366e9deb627",
     "provider": "Weil Wrecker Service / towXchange",
     "api": null
+  },
+  {
+    "name": "Phoenix",
+    "group": "Provider",
+    "label": "GW Towing & Impound",
+    "scope": "Private-property impounds handled by GW Towing in Phoenix. Other operators are not included.",
+    "note": "Have both identifiers ready. Call to confirm the pickup address, charges and proof of ownership before traveling.",
+    "status": "Public lookup",
+    "contacts": [
+      [
+        "GW Towing & Impound",
+        "623-759-2092",
+        "4410 N. 39th Ave., Phoenix, AZ 85019"
+      ]
+    ],
+    "inputs": "License plate and VIN fields",
+    "alias": "Greenway Towing GW Phoenix",
+    "links": [],
+    "added": "2026-12-25",
+    "id": "us-az-phoenix-gw-towing",
+    "state": "AZ",
+    "agency": "https://gwtowingandimpound.com/",
+    "url": "https://greenwayt.omadi.com/list/views/320",
+    "provider": "GW Towing & Impound / Omadi",
+    "api": null
+  },
+  {
+    "name": "Phoenix",
+    "group": "Provider",
+    "label": "Freeway Towing & Storage",
+    "scope": "Only Phoenix-area vehicles handled by Freeway Towing & Storage.",
+    "note": "The company advertises a free search. Online access is unverified. Call dispatch for pickup details. Released vehicles are excluded.",
+    "status": "Access limited",
+    "contacts": [
+      [
+        "Freeway Towing & Storage",
+        "602-377-0036",
+        ""
+      ]
+    ],
+    "inputs": "Plate or VIN advertised · form unverified",
+    "alias": "Freeway Towing Phoenix",
+    "links": [
+      [
+        "How Towbook searches work",
+        "https://intercom.help/towbook/en/articles/16866187-vehicle-locator"
+      ]
+    ],
+    "added": "2026-12-25",
+    "id": "us-az-phoenix-freeway-towing",
+    "state": "AZ",
+    "agency": "https://phoenixtowtruck.com/find-your-towed-vehicle/",
+    "url": "https://fts22228.towbook.net/",
+    "provider": "Freeway Towing & Storage / Towbook",
+    "api": null
+  },
+  {
+    "name": "Mesa",
+    "group": "Provider",
+    "label": "Valley Express Towing",
+    "scope": "Valley Express impounds only. The company lists locations in Mesa, Gilbert and Phoenix.",
+    "note": "Online access is unverified. Call to identify the correct yard and ask about police release requirements. Released vehicles are excluded.",
+    "status": "Access limited",
+    "contacts": [
+      [
+        "Valley Express Towing",
+        "480-899-4621",
+        ""
+      ]
+    ],
+    "inputs": "Plate per Towbook · form unverified",
+    "alias": "Gilbert Phoenix Valley Express",
+    "links": [
+      [
+        "How Towbook searches work",
+        "https://intercom.help/towbook/en/articles/16866187-vehicle-locator"
+      ]
+    ],
+    "added": "2026-12-25",
+    "id": "us-az-mesa-valley-express",
+    "state": "AZ",
+    "agency": "https://valleyexpresstowing.com/services/vehicle-impound/",
+    "url": "https://vet244934.towbook.net/",
+    "provider": "Valley Express Towing / Towbook",
+    "api": null
+  },
+  {
+    "name": "Houston",
+    "group": "Provider",
+    "label": "On Site Towing",
+    "scope": "Houston-area vehicles handled by On Site Towing only.",
+    "note": "Online access is unverified. Call with your plate to confirm which lot holds the vehicle before traveling.",
+    "status": "Access limited",
+    "contacts": [
+      [
+        "On Site Towing",
+        "281-616-5900",
+        ""
+      ]
+    ],
+    "inputs": "Plate advertised · form unverified",
+    "alias": "Onsite Towing Spring Cypress Humble New Caney",
+    "links": [],
+    "added": "2026-12-25",
+    "id": "us-tx-houston-on-site-towing",
+    "state": "TX",
+    "agency": "https://onsitetowing.com/services/locate-vehicle/",
+    "url": "https://api.onsitetowing.com/",
+    "provider": "On Site Towing",
+    "api": null
   }
 ]

@@ -17,7 +17,7 @@ Open [localhost:8000](http://localhost:8000/). No package installation, API keys
 ## What’s included
 
 - `index.html`, `style.css` and `app.js` implement the directory, filters, saved sources and contact details.
-- `sources.json` contains the public directory snapshot: 219 listings across 50 states and Washington, D.C. as of December 25, 2026. Listings are not a count of working searches or complete jurisdictions.
+- `sources.json` contains the public directory snapshot: 223 listings across 50 states and Washington, D.C. as of December 25, 2026. Listings are not a count of working searches or complete jurisdictions.
 - `pin.svg`, `road.svg` and `Inter.woff2` are served locally. Inter is distributed under the SIL Open Font License in [OFL.txt](OFL.txt).
 
 Location filtering runs in the browser. Saved source IDs are stored on the device. Submitting a direct Chicago or Norfolk search sends the entered identifier to that city's open data service. Other lookups open external services with their own terms and privacy practices. This repository contains no vehicle inventory.
