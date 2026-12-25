@@ -36,7 +36,7 @@ function match(r,str){
  const all=clean([r.name,r.alias,r.label,r.provider,r.contacts.map(c=>c[0]).join(' '),state,st,r.group].join(' '));
  return v.split(' ').every(w=>all.split(' ').some(t=>t.startsWith(w)));
 }
-const meta=r=>'<div class="meta"><span class="symbol">'+icon(r.group)+'</span>'+esc(r.group==='Provider'?'Private provider':r.group==='Statewide'?'Statewide':r.group+' agency')+'</div>';
+const meta=r=>'<div class="meta"><span class="symbol">'+icon(r.group==='Township'?'County':r.group)+'</span>'+esc(r.group==='Provider'?'Private provider':r.group==='Statewide'?'Statewide':r.group+' agency')+'</div>';
 const bookmark=r=>'<button class="bookmark" aria-label="Save '+esc(r.name+' '+r.label)+'" aria-pressed="'+saved.has(r.id)+'" data-save="'+r.id+'">'+icon('save')+'</button>';
 const status=r=>'<span class="tag '+(r.status==='Public lookup'?'good':'')+'">'+icon(r.status==='Public lookup'?'check':'info')+r.status+'</span>';
 const titleFor=r=>data.some(x=>x.name===r.name&&x.state===r.state&&x.id!==r.id)?'<strong class="subtitle">'+esc(r.label)+'</strong>':'';

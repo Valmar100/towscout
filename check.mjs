@@ -6,7 +6,7 @@ const rows = JSON.parse(read('sources.json'));
 const ids = new Set();
 const states = new Set();
 const statuses = new Set(['Public lookup', 'Access limited', 'Unverified', 'Pending', 'Notices', 'Sign-in']);
-const groups = new Set(['City', 'County', 'Statewide', 'Provider']);
+const groups = new Set(['City', 'County', 'Township', 'Statewide', 'Provider']);
 const cityApis = new Map([
   ['us-il-chicago', 'https://data.cityofchicago.org/resource/ygr5-vcbg.json'],
   ['us-va-norfolk-city-impound', 'https://data.norfolk.gov/resource/4dwc-v3t8.json']
