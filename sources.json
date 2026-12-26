@@ -6069,5 +6069,125 @@
     "url": "https://api.onsitetowing.com/",
     "provider": "On Site Towing",
     "api": null
+  },
+  {
+    "name": "Charleston County",
+    "group": "County",
+    "label": "Private-property tow log",
+    "scope": "Private-property tows reported in Charleston County. The same log includes repossessions, which are distinct from tows.",
+    "note": "Police tows are excluded. Call county dispatch for those, or Charleston Police if a city tow is missing. Confirm custody and the pickup address with the company.",
+    "status": "Access limited",
+    "contacts": [
+      [
+        "County dispatch · police tows",
+        "843-743-7200",
+        ""
+      ],
+      [
+        "Charleston Police · missing city tow",
+        "843-577-7434",
+        ""
+      ]
+    ],
+    "inputs": "Plate, VIN or vehicle details · results unverified",
+    "alias": "Charleston CDC private towing log repossession",
+    "links": [],
+    "added": "2026-12-26",
+    "id": "us-sc-charleston-county-private-tow-log",
+    "state": "SC",
+    "agency": "https://www.charleston-sc.gov/3295/Nonconsensual-Towing-Immobilization",
+    "url": "https://experience.arcgis.com/experience/d9aeb62038604e768201774d11d758cf/",
+    "provider": "Charleston County CDC / ArcGIS",
+    "api": null
+  },
+  {
+    "name": "Arlington",
+    "group": "Provider",
+    "label": "A-AArlington Abandoned Vehicle",
+    "scope": "Vehicles handled by A-AArlington in the Arlington area. This provider search is separate from the city lookup.",
+    "note": "Call to confirm possession, charges and pickup location. The address shown is the office.",
+    "status": "Public lookup",
+    "contacts": [
+      [
+        "A-AArlington Abandoned Vehicle",
+        "817-461-7855",
+        "714 East Division Street, Arlington, TX 76011"
+      ]
+    ],
+    "inputs": "License plate and VIN fields",
+    "alias": "A-Aarlington Towing AAArlington",
+    "links": [
+      [
+        "Office contact",
+        "https://a-aarlington.com/contact/"
+      ]
+    ],
+    "added": "2026-12-26",
+    "id": "us-tx-arlington-a-aarlington",
+    "state": "TX",
+    "agency": "https://a-aarlington.com/faq/",
+    "url": "https://aaarlington.omadi.com/list/views/421",
+    "provider": "A-AArlington Abandoned Vehicle / Omadi",
+    "api": null
+  },
+  {
+    "name": "Durham",
+    "group": "Provider",
+    "label": "Chandler’s Towing Service",
+    "scope": "Parking removals handled by Chandler’s Towing Service in the Durham area.",
+    "note": "Online access is unverified. Call dispatch to confirm the pickup lot. Released vehicles are excluded.",
+    "status": "Access limited",
+    "contacts": [
+      [
+        "Chandler’s Towing Service",
+        "919-596-4547",
+        ""
+      ]
+    ],
+    "inputs": "Plate per Towbook · form unverified",
+    "alias": "Chandlers Tire Auto Towing",
+    "links": [
+      [
+        "How Towbook searches work",
+        "https://intercom.help/towbook/en/articles/16866187-vehicle-locator"
+      ]
+    ],
+    "added": "2026-12-26",
+    "id": "us-nc-durham-chandlers-towing",
+    "state": "NC",
+    "agency": "https://chandlerstowingservice.com/wheres-my-car",
+    "url": "https://chandlerstowing.towbook.net/",
+    "provider": "Chandler’s Towing Service / Towbook",
+    "api": null
+  },
+  {
+    "name": "Winston-Salem",
+    "group": "Provider",
+    "label": "Ray’s Body Shop & Wrecker Service",
+    "scope": "Police and private-property impounds handled by Ray’s in Winston-Salem.",
+    "note": "Online access is unverified. Call the lot to confirm custody and any release requirements. Released vehicles are excluded.",
+    "status": "Access limited",
+    "contacts": [
+      [
+        "Ray’s Body Shop & Wrecker Service",
+        "336-788-6174",
+        "4345 S. Main St., Winston-Salem, NC 27127"
+      ]
+    ],
+    "inputs": "Plate or VIN advertised · form unverified",
+    "alias": "Winston Salem Rays Wrecker",
+    "links": [
+      [
+        "How Towbook searches work",
+        "https://intercom.help/towbook/en/articles/16866187-vehicle-locator"
+      ]
+    ],
+    "added": "2026-12-26",
+    "id": "us-nc-winston-salem-rays-wrecker",
+    "state": "NC",
+    "agency": "https://raysbodyshopandwrecker.com/pages/impounds-vehicle-storage",
+    "url": "https://rays10273.towbook.net/",
+    "provider": "Ray’s Body Shop & Wrecker Service / Towbook",
+    "api": null
   }
 ]
