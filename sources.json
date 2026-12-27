@@ -6189,5 +6189,69 @@
     "url": "https://rays10273.towbook.net/",
     "provider": "Ray’s Body Shop & Wrecker Service / Towbook",
     "api": null
+  },
+  {
+    "name": "Akron",
+    "group": "Provider",
+    "label": "Miller’s Towing Inc.",
+    "scope": "Impounds handled by Miller’s Towing in the Akron area only.",
+    "note": "Call before pickup to confirm custody, fees and release paperwork. Miller’s lists cash-only payment and holiday closures. Towbook excludes released vehicles.",
+    "status": "Access limited",
+    "contacts": [
+      [
+        "Miller’s Towing Inc.",
+        "330-773-7777",
+        "208 West Waterloo Road, Akron, OH 44319"
+      ]
+    ],
+    "inputs": "Plate or VIN per provider · form unverified",
+    "alias": "Millers Towing Akron Green Barberton Cuyahoga Falls",
+    "links": [
+      [
+        "Pickup and release",
+        "https://millerstowinginc.com/impound/"
+      ],
+      [
+        "How Towbook searches work",
+        "https://intercom.help/towbook/en/articles/16866187-vehicle-locator"
+      ]
+    ],
+    "added": "2026-12-27",
+    "id": "us-oh-akron-millers-towing",
+    "state": "OH",
+    "agency": "https://millerstowinginc.com/faq/",
+    "url": "https://mt26388.towbook.net/",
+    "provider": "Miller’s Towing Inc. / Towbook",
+    "api": null
+  },
+  {
+    "name": "Harrisburg",
+    "group": "Provider",
+    "label": "Harrisburg Towing Company",
+    "scope": "Private parking removals by Harrisburg Towing Company only.",
+    "note": "Call to confirm possession and the pickup lot before traveling. Towbook excludes released vehicles.",
+    "status": "Access limited",
+    "contacts": [
+      [
+        "Harrisburg Towing Company",
+        "717-966-1002",
+        ""
+      ]
+    ],
+    "inputs": "Plate per Towbook · form unverified",
+    "alias": "HTC Harrisburg private parking",
+    "links": [
+      [
+        "How Towbook searches work",
+        "https://intercom.help/towbook/en/articles/16866187-vehicle-locator"
+      ]
+    ],
+    "added": "2026-12-27",
+    "id": "us-pa-harrisburg-towing-company",
+    "state": "PA",
+    "agency": "https://harrisburgtowingcompany.com/",
+    "url": "https://htc251020.towbook.net/",
+    "provider": "Harrisburg Towing Company / Towbook",
+    "api": null
   }
 ]
