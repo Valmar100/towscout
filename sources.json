@@ -6253,5 +6253,73 @@
     "url": "https://htc251020.towbook.net/",
     "provider": "Harrisburg Towing Company / Towbook",
     "api": null
+  },
+  {
+    "name": "Phoenix",
+    "group": "Provider",
+    "label": "Priority Towing",
+    "scope": "Police-requested tows handled by Priority Towing in the Phoenix area.",
+    "note": "Online search is unverified. Call to confirm custody, the pickup lot and release requirements. Towbook excludes released vehicles.",
+    "status": "Unverified",
+    "contacts": [
+      [
+        "Priority Towing",
+        "602-232-6006",
+        ""
+      ]
+    ],
+    "inputs": "Plate per Towbook · local form unverified",
+    "alias": "Priority Towing LLC police tow",
+    "links": [
+      [
+        "Office locations",
+        "https://prioritytow.com/contact.php"
+      ],
+      [
+        "How Towbook searches work",
+        "https://intercom.help/towbook/en/articles/16866187-vehicle-locator"
+      ]
+    ],
+    "added": "2026-12-28",
+    "id": "us-az-phoenix-priority-towing",
+    "state": "AZ",
+    "agency": "https://prioritytow.com/police-release.php",
+    "url": "https://pt102359.towbook.net/",
+    "provider": "Priority Towing / Towbook",
+    "api": null
+  },
+  {
+    "name": "Phoenix",
+    "group": "Provider",
+    "label": "Arizona All Valley",
+    "scope": "Private-property impounds handled by Arizona All Valley in the Phoenix area.",
+    "note": "Online search is unverified. Call to confirm custody, the pickup lot and release requirements. Towbook excludes released vehicles.",
+    "status": "Unverified",
+    "contacts": [
+      [
+        "Arizona All Valley",
+        "602-278-1600",
+        ""
+      ]
+    ],
+    "inputs": "Plate per Towbook · local form unverified",
+    "alias": "Arizona Impound private parking",
+    "links": [
+      [
+        "Lot locations",
+        "https://arizonaimpound.com/contact.html"
+      ],
+      [
+        "How Towbook searches work",
+        "https://intercom.help/towbook/en/articles/16866187-vehicle-locator"
+      ]
+    ],
+    "added": "2026-12-28",
+    "id": "us-az-phoenix-arizona-all-valley",
+    "state": "AZ",
+    "agency": "https://arizonaimpound.com/find-my-car.html",
+    "url": "https://ai103626.towbook.net/",
+    "provider": "Arizona All Valley / Towbook",
+    "api": null
   }
 ]
