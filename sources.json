@@ -6321,5 +6321,64 @@
     "url": "https://ai103626.towbook.net/",
     "provider": "Arizona All Valley / Towbook",
     "api": null
+  },
+  {
+    "name": "Grimes",
+    "group": "Provider",
+    "label": "Rick’s Towing & Transport",
+    "scope": "Police and private-property impounds handled by Rick’s only.",
+    "note": "Call to confirm the pickup lot. Rick’s requires a paper release for West Des Moines, Urbandale and Clive police impounds. Towbook omits released vehicles.",
+    "status": "Access limited",
+    "contacts": [
+      [
+        "Rick’s Towing & Transport",
+        "515-715-4629",
+        ""
+      ]
+    ],
+    "inputs": "Plate per Towbook · form unverified",
+    "alias": "Ricks Towing West Des Moines Urbandale Clive Waukee",
+    "links": [
+      [
+        "West Des Moines Police FAQ",
+        "https://www.wdm.iowa.gov/government/police/frequently-asked-questions"
+      ],
+      [
+        "How Towbook searches work",
+        "https://intercom.help/towbook/en/articles/16866187-vehicle-locator"
+      ]
+    ],
+    "added": "2026-12-28",
+    "id": "us-ia-grimes-ricks-towing",
+    "state": "IA",
+    "agency": "https://www.rickstowingandtransport.com/impound-info",
+    "url": "https://rtt29474.towbook.net/",
+    "provider": "Rick’s Towing & Transport / Towbook",
+    "api": null
+  },
+  {
+    "name": "Memphis",
+    "group": "Provider",
+    "label": "Tow Mate",
+    "scope": "Memphis vehicles held by Tow Mate only.",
+    "note": "Call to confirm possession and the pickup address. The advertised search opens a request for towing service, not an impound lookup.",
+    "status": "Unverified",
+    "contacts": [
+      [
+        "Tow Mate",
+        "901-300-9495",
+        ""
+      ]
+    ],
+    "inputs": "Call with plate or VIN",
+    "alias": "Memphis Towing Service TowMate",
+    "links": [],
+    "added": "2026-12-28",
+    "id": "us-tn-memphis-tow-mate",
+    "state": "TN",
+    "agency": "https://towmatetn.com/find-my-car/",
+    "url": null,
+    "provider": "Tow Mate / Towbook",
+    "api": null
   }
 ]
