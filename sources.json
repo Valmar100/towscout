@@ -6380,5 +6380,65 @@
     "url": null,
     "provider": "Tow Mate / Towbook",
     "api": null
+  },
+  {
+    "name": "South Metro",
+    "group": "Provider",
+    "label": "Reliable Recovery 24 Hour Towing",
+    "scope": "Reliable Recovery impounds only in the Minnesota south metro area.",
+    "note": "Provider advertises service across the south metro, not complete regional coverage. Call to confirm possession and the pickup address. Locator access unverified; Towbook omits released vehicles.",
+    "status": "Access limited",
+    "contacts": [
+      [
+        "Reliable Recovery 24 Hour Towing",
+        "952-227-4357",
+        ""
+      ]
+    ],
+    "inputs": "Plate per Towbook · form unverified",
+    "alias": "Reliable Recovery 24 Hour Towing South Metro",
+    "links": [
+      [
+        "How Towbook searches work",
+        "https://intercom.help/towbook/en/articles/16866187-vehicle-locator"
+      ]
+    ],
+    "added": "2026-12-29",
+    "id": "us-mn-south-metro-reliable-recovery",
+    "state": "MN",
+    "agency": "https://952carhelp.com/",
+    "url": "https://rr26261.towbook.net/",
+    "provider": "Reliable Recovery 24 Hour Towing / Towbook",
+    "api": null
+  },
+  {
+    "name": "Indianapolis",
+    "group": "Provider",
+    "label": "Indys Best Towing",
+    "scope": "Vehicles held by Indys Best Towing only.",
+    "note": "Provider also says some accident vehicles go to the local police impound; use the separate city route. Call to confirm the actual pickup address. Locator access unverified; Towbook omits released vehicles.",
+    "status": "Access limited",
+    "contacts": [
+      [
+        "Indys Best Towing",
+        "317-446-5655",
+        "1231 West Troy Ave, Indianapolis, IN 46225"
+      ]
+    ],
+    "inputs": "Plate per Towbook · form unverified",
+    "alias": "Indys Best Towing Indianapolis",
+    "links": [
+      [
+        "How Towbook searches work",
+        "https://intercom.help/towbook/en/articles/16866187-vehicle-locator"
+      ]
+    ],
+    "added": "2026-12-29",
+    "id": "us-in-indianapolis-indys-best-towing",
+    "state": "IN",
+    "agency": "https://indysbesttowing.com/contact-us",
+    "url": "https://ibt89711.towbook.net/",
+    "provider": "Indys Best Towing / Towbook",
+    "api": null
   }
 ]
