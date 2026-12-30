@@ -6440,5 +6440,35 @@
     "url": "https://ibt89711.towbook.net/",
     "provider": "Indys Best Towing / Towbook",
     "api": null
+  },
+  {
+    "name": "Benson",
+    "group": "Provider",
+    "label": "Rapid Towing & Recovery",
+    "scope": "Vehicles held by Rapid Towing & Recovery only.",
+    "note": "Provider advertises service in Benson, Tucson and Sierra Vista. Call to confirm possession and the actual pickup lot before traveling. Towbook omits released vehicles. Locator access unverified.",
+    "status": "Access limited",
+    "contacts": [
+      [
+        "Rapid Towing & Recovery",
+        "520-586-8601",
+        "521 N Ocotillo Road, Benson, AZ 85602"
+      ]
+    ],
+    "inputs": "Plate per Towbook · form unverified",
+    "alias": "Rapid Towing and Recovery Benson Tucson Sierra Vista",
+    "links": [
+      [
+        "How Towbook searches work",
+        "https://intercom.help/towbook/en/articles/16866187-vehicle-locator"
+      ]
+    ],
+    "added": "2026-12-30",
+    "id": "us-az-benson-rapid-towing-recovery",
+    "state": "AZ",
+    "agency": "https://rapidtowingandrecovery.com/locate-vehicle/",
+    "url": "https://ra30638.towbook.net/",
+    "provider": "Rapid Towing & Recovery / Towbook",
+    "api": null
   }
 ]
