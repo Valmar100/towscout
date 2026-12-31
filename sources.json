@@ -6470,5 +6470,35 @@
     "url": "https://ra30638.towbook.net/",
     "provider": "Rapid Towing & Recovery / Towbook",
     "api": null
+  },
+  {
+    "name": "Burlington",
+    "group": "Provider",
+    "label": "Morgan's Towing",
+    "scope": "Vehicles held by Morgan’s Towing only.",
+    "note": "Provider advertises Burlington and Alamance County service. Call to confirm possession and pickup location; office-hours-only releases. Towbook omits released vehicles. Locator access unverified.",
+    "status": "Access limited",
+    "contacts": [
+      [
+        "Morgan's Towing",
+        "336-266-8171",
+        "4028 North Carolina Highway 49, Burlington, NC 27215"
+      ]
+    ],
+    "inputs": "Plate per Towbook · form unverified",
+    "alias": "Morgan’s Towing Alamance County Burlington",
+    "links": [
+      [
+        "How Towbook searches work",
+        "https://intercom.help/towbook/en/articles/16866187-vehicle-locator"
+      ]
+    ],
+    "added": "2026-12-31",
+    "id": "us-nc-burlington-morgans-towing",
+    "state": "NC",
+    "agency": "https://morganstowingnc.com/",
+    "url": "https://mt21716.towbook.net/",
+    "provider": "Morgan's Towing / Towbook",
+    "api": null
   }
 ]
