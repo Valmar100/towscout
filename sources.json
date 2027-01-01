@@ -6504,5 +6504,64 @@
     "url": "https://mt21716.towbook.net/",
     "provider": "Morgan's Towing / Towbook",
     "api": null
+  },
+  {
+    "name": "Orange County",
+    "group": "County",
+    "label": "Sheriff’s Office tow reports",
+    "scope": "Tows that participating companies report to the Orange County Sheriff’s Office.",
+    "note": "Select Florida on the map. If you can’t find your vehicle, call the sheriff’s dispatcher. Other agencies may use separate systems.",
+    "status": "Public lookup",
+    "contacts": [
+      [
+        "Sheriff’s non-emergency dispatch",
+        "407-836-4357",
+        ""
+      ]
+    ],
+    "inputs": "VIN, plate, tow dates and vehicle details",
+    "alias": "OCSO Orange County Sheriff TowPro Find My Impound",
+    "links": [],
+    "added": "2027-01-01",
+    "id": "us-fl-orange-county-sheriff-towpro",
+    "state": "FL",
+    "agency": "https://www.ocso.com/towpro/",
+    "url": "https://findmyimpound.com/",
+    "provider": "TowPro / Find My Impound",
+    "api": null
+  },
+  {
+    "name": "Laurel",
+    "group": "Provider",
+    "label": "Past & Present Towing & Recovery",
+    "scope": "Vehicles held by Past & Present Towing & Recovery only.",
+    "note": "Locator access is unverified. Towbook omits released vehicles. Call to confirm possession, pickup location and release requirements before traveling.",
+    "status": "Access limited",
+    "contacts": [
+      [
+        "Past & Present Towing & Recovery",
+        "301-210-6222",
+        "7810 Academy Ln, Laurel, MD 20707"
+      ]
+    ],
+    "inputs": "Plate per Towbook · form unverified",
+    "alias": "Past and Present Towing Recovery Laurel",
+    "links": [
+      [
+        "How Towbook searches work",
+        "https://intercom.help/towbook/en/articles/16866187-vehicle-locator"
+      ],
+      [
+        "Vehicle release",
+        "https://mdtowing.com/vehicle-release/"
+      ]
+    ],
+    "added": "2027-01-01",
+    "id": "us-md-laurel-past-present-towing",
+    "state": "MD",
+    "agency": "https://mdtowing.com/",
+    "url": "https://pptr252713.towbook.net/",
+    "provider": "Past & Present Towing & Recovery / Towbook",
+    "api": null
   }
 ]
