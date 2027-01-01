@@ -297,13 +297,13 @@
     "name": "Connecticut",
     "group": "Statewide",
     "label": "State DMV portal",
-    "scope": "Connecticut plans a 24-hour search for covered nonconsensual tows by January 1, 2027. It excludes consensual tows and repossessions.",
-    "note": "No account creation is planned for public searches. Wreckers and storage operators generally have 48 hours to report a tow. Records may appear later. For a recent tow, contact the agency that ordered it.",
+    "scope": "Statewide portal required from January 1, 2027 for qualifying police-ordered and private-property nonconsensual tows. Consensual tows and repossessions excluded.",
+    "note": "DMV’s published public-search link currently redirects to a Salesforce login. Anonymous search is not verified. Wreckers and storage operators generally have 48 hours to report a tow; records may appear later. For a recent tow, contact the ordering agency or posted towing company.",
     "status": "Pending",
     "url": null,
     "agency": "https://www.cga.ct.gov/2026/act/pa/pdf/2026PA-00024-R00SB-00413-PA.pdf",
     "contacts": [],
-    "inputs": "Public search not yet verified",
+    "inputs": "Public search link published · access unverified",
     "provider": "Connecticut Department of Motor Vehicles",
     "links": [
       [
@@ -311,8 +311,12 @@
         "https://portal.ct.gov/dmv/"
       ],
       [
-        "DMV public access and reporting rules · Section 9",
+        "DMV public access and reporting rules",
         "https://portal.ct.gov/dmv/commercial-and-industry-services/towing"
+      ],
+      [
+        "Published public-search link · currently redirects to login",
+        "https://ctdmv.my.salesforce-setup.com/servlet/networks/switch?networkId=0DBcs0000001fqj"
       ]
     ],
     "alias": "",
